@@ -1,5 +1,31 @@
 [
   {
+    "id": "rentguard-africa",
+    "title": "RentGuard Africa: Affordable Rental Marketplace",
+    "category": "Housing",
+    "tagline": "Locals lose homes to Airbnb – we surface affordable long‑term rentals and protect them",
+    "dateAdded": "2026-11-28",
+    "whyNow": "Rising rent prices and a surge in short‑term rentals are displacing low‑income tenants just as digital tools make data‑driven housing platforms feasible.",
+    "proof": [
+      {
+        "text": "Cape Town’s housing crisis is being worsened by foreign investors and the rise of Airbnb short‑term rentals.",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX0VOU3NIVkRkY0U1RGRHS3lmelFrb0pDMk9HdlJXa3NLT2RLVTJZM3VqRDVpOGh5YjFoQWQ1aXhsTzVOWUJvTElXS1JIV21GSFVpYmpMb0FHaVAtWUo2M1hfdFlmYkZCd2w1ZF9xS1hLeUVDR2V3R1FUZm9GcFpRRGdSaUJFc2lzazFrQzBDRDJPSzN0SlFyQUF5ZGRmbGVFYVJjTC1tSVU5VEZYcDIxalVMNUc5VnBPVWZDMEdON0c5R1RyMFplampMUk0yRjRZblFNTlB3"
+      },
+      {
+        "text": "Morocco is looking to European models to address its own housing shortage, highlighting the urgency of affordable housing solutions in North Africa.",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcDFsNjNJRjB6RHlfLUJmV05OYzBuZGZFZFpOX1lBZXBnM1Q0Y0xXMS13Mzl0bW8xTWx4MjlLZEhDNGJxbk0wZ3ZKY1pkd1ZuNW1ZbDlpc21HZEt0Y0ZzcU1uelNGSExMOUx1dGRXcUE0NVpmYk5maG1qclRabmdHQzRfREctdw"
+      },
+      {
+        "text": "Investors are increasingly targeting student housing, turning the accommodation shortage into a profit opportunity.",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWF9zNzRyRWVzenhvdm9ISXdKVmJPS3NYYU1NcG5hVENFUjZrVURldzJydHRNUlE1T3lNaXN3NmtNVi1tZTdoSmpULUpSZFVZYjYtWnZwcmlvYmg5UjdOUHRIYWJheGhXRGN1QTd3d2Vvc2ItX0REeHluNUNqc1ExVQ"
+      }
+    ],
+    "marketGap": "There is no dedicated platform that aggregates affordable long‑term rentals while flagging properties converted to short‑term Airbnb listings, leaving low‑income renters without reliable options.",
+    "executionPlan": "Launch an MVP web app that scrapes rental listings, tags properties used for Airbnb via public data, and curates a searchable list of affordable long‑term homes. Partner with local NGOs for verification and charge a subscription fee to landlords for premium visibility. Expand to include rent‑to‑own financing options after gaining user traction.",
+    "competitor": "None exists specifically; closest alternatives are general property portals like Property24 that do not filter short‑term rentals.",
+    "trend": "Digital real‑estate platforms and rising housing affordability crises are converging across African cities."
+  },
+  {
     "id": "affordable-community-wifi-uganda",
     "title": "Community Wi‑Fi Microbundles",
     "category": "Connectivity",
@@ -464,31 +490,5 @@
     "executionPlan": "Develop an API that plugs into mobile money platforms to score transactions in real time using machine‑learning models trained on known fraud patterns. The MVP will include a rule‑based engine and a simple dashboard for operators to view alerts. Pilot with a regional operator and charge a subscription per‑transaction‑volume fee.",
     "competitor": "none exists as a dedicated AI‑powered real‑time fraud detection SaaS for African mobile money",
     "trend": "AI‑driven digital deception and rising mobile money adoption are fueling a surge in fraud across Africa"
-  },
-  {
-    "id": "feeflex-installment-platform",
-    "title": "FeeFlex: Installment & Transparency Platform for School Fees",
-    "category": "Education",
-    "tagline": "Parents can spread school fees into affordable installments and track payments in real time",
-    "dateAdded": "2026-11-07",
-    "whyNow": "School fees are soaring across Nigeria, turning education into a luxury for many families, while the government’s tuition‑fee reviews signal a volatile pricing environment. Digital payment adoption is high, creating a window to introduce a tailored, transparent fee‑installment solution now.",
-    "proof": [
-      {
-        "text": "Rising school fees are forcing parents to struggle to afford education, as reported in the NASS Roundup.",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1BUNzVIUUp5c3NKOFhEZ2otVm50X3BrMmloR3dkVWJDZEREZlY0ejBkc3JYZmF3YmVWRU9Hem9TeGVVNXc0MElUamFrcjViYWtmZDFDQktybGZsZnBGMHhGTHNQWTBlZGs0QzZfMk1TbjJkLWFxR3FiLXM5RmNLdk40VHZlREVBNXVCaTY1OWNySzVlWmVlNUlZRWQxUTdDTXo1dXQzR1RRZEpxOHhiZlpTT3lGN2NqT2NROWVGZjlmSkZXSjhwcktyNllwdFE3OHA3VmZrLWRzR0NJMkg2eXNmNV9yT2tV?oc=5"
-      },
-      {
-        "text": "Parents in Kogi describe education as becoming a luxury due to soaring school fees.",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0d3LWxHNXZBOTA3OXNXQUpsV3huY2lQcTR5eXRPYzZadVVKNndleWFRRFNlZFAzMWFWZU1LNU9nZVhiTXJ2M2pNTjhlT1V3WHc0WUpTekhiQ2kwel9Ha2tEcEM5d0FxZEpDUk5CdTltTld3ZGt5a1JDM0l5MDRvR2NReExUc0pvckotWG5PcEpDbHVfLTJYbmpDWW1UTFU1?oc=5"
-      },
-      {
-        "text": "The government is reviewing tuition fees in state‑owned tertiary institutions, underscoring the need for fee transparency.",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcHRVM3RwclhibEd4WGxMS2poUmJlRlBTYlc3OEpJcmREX0lTb1JpRnRCUGZfTXJYUFFTSWpUWmk5WGJRWThabzgtVDNra3NTczZ2QmNJckM4ZF9IQW1rUHRyR1hXdFdaa1FSeEw1MFEzajI3Z0dEUDIxWHczNkFaVUs4Sm5ybkE?oc=5"
-      }
-    ],
-    "marketGap": "No dedicated platform currently lets parents set up, monitor, and pay school fees in manageable installments while providing schools with transparent fee schedules and escrow protection. Existing payment gateways are generic and lack education‑specific features.",
-    "executionPlan": "Build an MVP mobile/web app that integrates with Nigerian banks and payment processors to offer zero‑interest installment plans for school fees. Start with a pilot in Kogi and Lagos, onboarding 5–10 schools and offering parents a simple dashboard to schedule payments and view fee breakdowns. Monetize through a small transaction fee on each installment and a subscription tier for schools to access analytics and escrow services.",
-    "competitor": "None exists that focuses specifically on school‑fee installment management; the closest alternatives are generic payment processors like Paystack or Flutterwave.",
-    "trend": "Accelerating digital payments and growing concerns over tuition fee inflation are driving demand for transparent, affordable education financing solutions."
   }
 ]
