@@ -1,5 +1,31 @@
 [
   {
+    "id": "water-risk-analytics-supply-chain",
+    "title": "AquaChain: Real-time Water Risk Intelligence for African Supply Chains",
+    "category": "Climate & Water",
+    "tagline": "Businesses lose money when water shortages disrupt their supply chains.",
+    "dateAdded": "2026-11-29",
+    "whyNow": "Increasing El Niño activity is intensifying droughts across Southern Africa, and recent reports show supply chains are already feeling water stress, making immediate risk visibility essential.",
+    "proof": [
+      {
+        "text": "Africa’s supply chains face growing water risks",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUR6NW1Zbk52SjdmU09fVW1sOXVkWXhvQW1vSlBReFlNclJ0QUhOQ3NrNWQyQkR6eTFZOEM5cUxBR3pNWHFxbGZkbzA4bzBDSkU5TjZtbVMtWnJzT01vQThHWlBSajFmaEhfamFrOTdnNUwwWkdyNFdkRi1FdVlDVDZqU3ZvV0JVa1R3Z2ttU3RmR3RuUmlRb1o1c3I0SGJNbFJLbWM5cE13dGVKcVpySWllZ3E?oc=5"
+      },
+      {
+        "text": "South Africa faces a climate resilience test as El Niño threat grows",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjBnRXZ5RjZWX21pYmhDN1JtUjVjSGEzMXVzSTRlZ3Y2ZTI4NEd4aHpTTjBPbE1jTVlMYUtuUzFNazNqalFvYkg1UkhFeGdOOThwX19LMHBoLTNaQnNYUWVvX05pY2ZuZkNJV2x0T3ladnJZeDZ2MHpFdFpsbUV3ZWFVV0tXRl9sZERNWmNCTEFDWkl5bU5XUGFwYndfc0R1R1AtSmJ1RlpvVnJxZHlnMw?oc=5"
+      },
+      {
+        "text": "Morocco secures €434m AfDB backing to link governance reform to climate resilience",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHozUV9TWGo5emxIenlqbXdVUlhOaGFXeVV5VkVONnZzckt5ejBva1hFaHFFNXg0R2RrTVdHd2Q5OFlLcFlwMnZNMUs2eWxEX2RkQ2hKc1JBQ2JhRi1OTTRtNjNEbjQ5VUdxS3VfYkZSZy1feEFkaTJUbmJTWnFtdGYwZWN5SURFc1pSdG1LMFlHVTFNenlORXk2aTI3Vk1UMjkzNlZXbFU?oc=5"
+      }
+    ],
+    "marketGap": "There is no affordable, localized platform that provides SMEs and larger firms with actionable, real-time water scarcity forecasts and mitigation recommendations for their specific supply routes.",
+    "executionPlan": "Build an MVP that aggregates satellite-derived soil moisture and river flow data for key African corridors, overlaying it with users’ supply-chain routes to generate alerts. First launch in South Africa and Morocco with a subscription model for tiered alerts and consulting add‑ons. Monetize via monthly SaaS fees and premium data packages.",
+    "competitor": "None offers a dedicated water-risk SaaS for African supply chains; closest is general climate analytics firms like ClimateAI, but they lack supply-chain integration.",
+    "trend": "Climate-related water scarcity is becoming a top operational risk for African businesses as extreme weather patterns intensify."
+  },
+  {
     "id": "rentguard-africa",
     "title": "RentGuard Africa: Affordable Rental Marketplace",
     "category": "Housing",
@@ -464,31 +490,5 @@
     "executionPlan": "Build an MVP mobile app that connects farmers to a pool of pre‑qualified micro‑lenders via API integrations with banks like FCMB and Mastercard’s platform. Pilot in Kenya’s Rift Valley using satellite‑imagery and transaction data for credit scoring. Monetize through a small origination fee and interest spread shared with lenders",
     "competitor": "M‑Shwari offers micro‑loans but isn’t tailored to seasonal agricultural cycles, so it’s not a direct competitor",
     "trend": "Digital agriculture financing is accelerating as mobile penetration and data‑driven credit scoring become mainstream across Africa"
-  },
-  {
-    "id": "mobile-money-fraud-guard",
-    "title": "FraudShield: Real-Time Mobile Money Fraud Detection",
-    "category": "Fintech & Payments",
-    "tagline": "Stop scammers from draining your mobile money wallets",
-    "dateAdded": "2026-11-08",
-    "whyNow": "With mobile money fraud cases doubling globally and a surge of scams targeting African youth, immediate protection is critical.",
-    "proof": [
-      {
-        "text": "Ghana’s youth are being caught in Ponzi traps that siphon their mobile money savings",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2ItWThJSWVoTFhjOVJuaXNyem1JMHJ3OGlxbFZqT285cUl5U2NJSWZZRk5pdXNBemo3bnZ6SXRfTXpxTzZPbFN1NTgtcXZTVlI1M0ZSOHBkeTJ5WVY3eFFDQXZxX0JudWFmVDhyV2ZNTFBtcmhnSU5GNmZVVUZNUFY5UWVfTmRnN2dKSmlDc3N4MDNoWmhsMkxkUUlLY2lVbFJtQkJXaw?oc=5"
-      },
-      {
-        "text": "Banks are facing a trust meltdown as fraud cases surge across mobile money services",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcER2aFMyYU9saXA0aGFGSzdQTGszY1QzZEp5YXl2blJlcVRUV3kxeGtlb3NqRDJsQjEyaEZ0aDJLeDNtSlJKT1pranhVc0d6aUt6Z29oYzlxcEhxaFhsazFLQVJmd0ZINVJaSzRqZy0wTW1Gam1mU1hqc2FNY0FMM2hDOGhxNmVycWJrQ1JsbUxFTjhvTzFvbEg3RGFHWnlmb3JnbUdrbw?oc=5"
-      },
-      {
-        "text": "A hackathon is being organized to tackle mobile money fraud, highlighting the urgent need for solutions",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdXpSbjA3ZXM2OHdCMzlXd2dUeVpWLWJnUXhZeWV4eVVDZmwxOUV2ZnUwbmh2b3ZQVElIbFhMWXpyajNYazNKd21PdmRUQUtFZS1qN010eVlRYnl2R05LVVF4bXkyUEcwblUxUW5LOU9JTzFrMDIxT1FMN292OFZ0a2VrVWFsOGJEUnViWXZTRTZhVHk4aUM2b21PT1IxOVRselJVb1VkTDlYNVI4QjBWcHFLeHhTV2NqWFFtTFYxS1dQbmI4UE12dDJFSHFsVHU0R3p2ZXlNMA?oc=5"
-      }
-    ],
-    "marketGap": "Mobile money providers rely on reactive, manual reviews that miss many fraudulent transactions, leaving users exposed and eroding trust.",
-    "executionPlan": "Develop an API that plugs into mobile money platforms to score transactions in real time using machine‑learning models trained on known fraud patterns. The MVP will include a rule‑based engine and a simple dashboard for operators to view alerts. Pilot with a regional operator and charge a subscription per‑transaction‑volume fee.",
-    "competitor": "none exists as a dedicated AI‑powered real‑time fraud detection SaaS for African mobile money",
-    "trend": "AI‑driven digital deception and rising mobile money adoption are fueling a surge in fraud across Africa"
   }
 ]
