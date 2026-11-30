@@ -1,5 +1,31 @@
 [
   {
+    "id": "school-fee-finance-platform",
+    "title": "EduPay: Transparent Tuition Financing",
+    "category": "Education",
+    "tagline": "Parents can afford school fees without hidden charges or impossible lump‑sum payments",
+    "dateAdded": "2026-11-30",
+    "whyNow": "Public outcry over steep school fees and accusations of greedy fee collection are intensifying, while Kano’s N3 billion scholarship program shows massive demand for affordable education financing. The convergence of fintech growth and urgent parental concerns makes a dedicated tuition financing solution timely.",
+    "proof": [
+      {
+        "text": "Ahmed Musa says he collects fees because of school operating costs, sparking accusations of greed.",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM05BRVFoclJTVFVtM2kyd1NHYmxGdnh3TXp6bS1JbFVSc0JzejM2ZkthRTJ5SDRVNTBjTVB4TzhKbVg0WC15bGZpdlphTmlLV2ZpM2pDR3B6VTZsNERTdGRHekRzM0szNWtjQWoxZTl2RGpVVmVGb3RpTFd5VDNHMmdad3lPZkhuYnNuUjk4MV92Z1NiN0VNelpjdXBPdGt4R05HN0RfU2ZlNkVLM0FlVXNoaUhrUXQ0OElxZkVB?oc=5"
+      },
+      {
+        "text": "Nigerians are debating the high cost of school fees, with many calling them unaffordable.",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcE9aRGthOXBxNFJwUmVaeGIwNjQ5SS16YXA3anJtbWpFMzFDY1RiZXJmWjBlVlNSXzl1eF9rY2N0RXV1ZnBxX01WbkpWT3dLYk93MWIza0J6SDZSYXhneUExOF9CSndxOUtKTjhfUWlvTVdkN2REeWFWN2ZxQjJFX3Z5US1HbERKck5VbjY1NkhYMG5xcnY5RjhXUlV6OU1YRHdrbjVHbWZpcFB1RUE4SnoycFlHQTUtT1d2RUU3bExyZw?oc=5"
+      },
+      {
+        "text": "Kano state has allocated N3 billion to fund scholarships for 120,000 students.",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmkzUTdVekpkek5kXzE3dHZ5UW5uQllFYTBiOU9yeXR4a0J5Ym1hV3RXTERQczRMd290UE1ER21SaFYzX3RCVkxtREpZaHhybUFKMjVDeVQyeHRrR0YxUnV0VFRHWDI0U3ZLcy1DUXgzcmxyTXFmV0pRTlFsMlF5Vy01ano2aktTUGc?oc=5"
+      }
+    ],
+    "marketGap": "There is no dedicated platform in Nigeria that offers transparent, low‑interest installment plans or scholarship‑matching services specifically for school tuition, leaving parents to rely on ad‑hoc loans or pay full fees upfront.",
+    "executionPlan": "Build a mobile MVP that connects parents with partnered schools to set up zero‑interest, short‑term installment plans synced to term dates. Pilot with 5 schools in Kano and Jos, integrating a simple credit‑scoring model based on parental income verification. Monetize through a modest service fee on each installment and a commission on successful scholarship matches.",
+    "competitor": "None offers education‑specific tuition financing; general fintechs like Paystack handle payments but not structured school fee loans.",
+    "trend": "Rapid fintech adoption across Africa is enabling new credit products, while rising education costs are driving demand for affordable financing solutions."
+  },
+  {
     "id": "water-risk-analytics-supply-chain",
     "title": "AquaChain: Real-time Water Risk Intelligence for African Supply Chains",
     "category": "Climate & Water",
@@ -464,31 +490,5 @@
     "executionPlan": "Launch an MVP web/mobile app that lets businesses input their water permit details, view allocation schedules on a calendar, receive automated reminders, and store required documents. Partner with municipal water authorities in Lagos and Johannesburg to integrate API feeds where possible. Pilot with 20 retailers and food stalls, iterate based on feedback, and charge a low monthly subscription plus a fee for each permit filing service.",
     "competitor": "None exists as a water‑specific compliance SaaS in Africa; the closest alternatives are generic document management tools like Google Workspace, which lack industry‑specific features.",
     "trend": "Escalating climate‑induced water scarcity is driving stricter regulation and creating demand for tech‑enabled compliance solutions."
-  },
-  {
-    "id": "farm-credit-bridge-kenya",
-    "title": "FarmCred Connect",
-    "category": "Agri-fintech",
-    "tagline": "Kenyan smallholder farmers can’t secure affordable credit because digital financing platforms are underfunded and fragmented",
-    "dateAdded": "2026-11-09",
-    "whyNow": "With major banks and Mastercard only just launching a pilot platform and donor funding drying up, the financing gap is widening, making it critical to create a sustainable, low‑cost credit marketplace now",
-    "proof": [
-      {
-        "text": "FCMB and MasterCard have launched a farmer financing platform",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1NzanZDbmNRdnRWVFI0Y2kwY2o1cHdMYnNkY3RpbWZZQVZXcjVLUkotV3NlYldCUjFVYWc3R2E5ZHlnaWdIaHlwcTlqazUwYmpPbXgwWW9uRXJfcVNPSHAwamx5b1VHSlBndlE3el9hM2xCR3RkSzhydWxmMlNqTC02X05XWFVydmplVUhtQ2lKbS1JVnlMZVVn?oc=5"
-      },
-      {
-        "text": "Donor funding pressures are putting digital services for smallholder farmers at risk",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmdTMU9IaEJaQWtjQ2NINTZjQ2FqdEhsc3pjN2hlVlV3RzB4OGc0OG5zUHlnVkZHdTZ1cmNnMnhxeDViXzh0ZlJFOS11bXM4T3loSzRObFRIMi1KRHdHWUhuLW5IYUxWdUNLQmhqTnRhWDZPczRYdUptS2ZqMDlyQnR3VDJ1STZvdVZIV0YtN2xzaWhCLTdBNjJGWVdLMUtuQXVOVQ?oc=5"
-      },
-      {
-        "text": "Declining agriculture funding is pushing innovators to seek new financing models",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZW1SOWhpcGZkaG5WUnF4U01ITWFNZktvaGFFOGgzN2l6VjRnWjlvWGl4SFdWRlJUTEdQRmVBRXVxdkhTV2l4MWlmQkFldWluWjVid1JQU01MMGRHVkNub3F0RndMUzVBNTlQT0NXOFVGWnlmU1k5VFBleEE4R2ZqQXUxY3NaMmNVa2hCSlZQc2tkZTI1MzRQZWlDZmQ1TkFJeDEwNWNYUmEzVHpXMXVPMTZOcmVwVzRrMVdsSldCLVZFZlM4UUx2NzVIbw?oc=5"
-      }
-    ],
-    "marketGap": "There is no end‑to‑end, farmer‑centric credit marketplace that aggregates bank, fintech, and impact‑investor liquidity while offering transparent terms and mobile‑first access",
-    "executionPlan": "Build an MVP mobile app that connects farmers to a pool of pre‑qualified micro‑lenders via API integrations with banks like FCMB and Mastercard’s platform. Pilot in Kenya’s Rift Valley using satellite‑imagery and transaction data for credit scoring. Monetize through a small origination fee and interest spread shared with lenders",
-    "competitor": "M‑Shwari offers micro‑loans but isn’t tailored to seasonal agricultural cycles, so it’s not a direct competitor",
-    "trend": "Digital agriculture financing is accelerating as mobile penetration and data‑driven credit scoring become mainstream across Africa"
   }
 ]
