@@ -1,5 +1,31 @@
 [
   {
+    "id": "shecofin-women-farmer-credit",
+    "title": "SheCoFin: Credit for Women Farmers",
+    "category": "Agri-fintech",
+    "tagline": "Women farmers can’t get the credit and equipment they need to scale their higher‑yield farms",
+    "dateAdded": "2026-12-02",
+    "whyNow": "Women smallholders are already delivering 18% higher yields per hectare, yet they face a chronic credit and equipment gap that stalls growth. New financing partnerships and gender‑focused agricultural initiatives are emerging, making it the right moment to launch a dedicated solution.",
+    "proof": [
+      {
+        "text": "Women farmers earn 18% more per hectare despite smaller farms",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXNzclVpTXBhUG9nSlc0YTBJVThybDN6anZNcFVibXVIdWhzT1JEckpLMWlhUTQ4NVIzZDBwdm41R0ZHR1hJdnlsVi1qamdPWjlIT25XbXdsclNHTkcycDdETWJDRHNxd24tWTFiUk5rNm5UWUJtVGxBaWJ5Q1lFRm9DQ0ZuSkVPQlczS3BFc3lNY0RLRHQ5dVFVMnd4V3otVTBDaFZWTkVPVUdE?oc=5"
+      },
+      {
+        "text": "Lack of Credit, Equipment Limits Women’s Gains in Agriculture",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLVFIWmYyRmR4NVNPUXI1Q3lyNGpNWEFTMWRTMUNrMjR5TXBlVXJocmJhbzlDSlo1ZjhwaFpmZXRWaDhQVkZ3SG80UGhBWFlwdWI2bkVuNVFfWVk1ZDBvdWhVTEp4a0xaT1diemdOQzNMZjdRNnFPRlgtLXBnY2pFMFZ1SjRqakFDU3otMHdR?oc=5"
+      },
+      {
+        "text": "Equity Group leads Africa-wide partnership to expand agricultural financing and insurance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVRrRzliV04yWkdzWVMtVWR6cE1tT3d1Z1ZBQUFyTGRjNWRyRGRzc1RRVE5nS1RoeDY1aHB6b0F0SGlBTXA3ZnhLWnhzbXJRWDNUcy11MnFNd3FZNkZPNTg1Z21Zc0JCTTNyOWpTeFVlelNqU2FzZ1BMbFFFR0JrUUlJSGpJeFlnVERjVVF2Q2VNclFTek1xUzE0SnR4U29SZ2FJ?oc=5"
+      }
+    ],
+    "marketGap": "Existing agri‑fintech platforms offer generic loans but none provide gender‑tailored credit scoring, collateral alternatives, or bundled equipment financing for women smallholders. This leaves a financing vacuum for the most productive segment of farmers.",
+    "executionPlan": "Launch a mobile‑first loan marketplace that uses farm productivity data and satellite imagery to assess creditworthiness of women farmers. Partner with Equity Group to pilot the product in Kenya, offering short‑term cash loans plus equipment leasing bundles. Monetize through interest rate spreads and a small service fee on equipment rentals, scaling to other East African markets as data models improve.",
+    "competitor": "Tulaa (generic agri‑fintech platform) – no dedicated women‑focused credit solution",
+    "trend": "Growing emphasis on gender inclusion in agriculture and rising private‑sector financing initiatives across Africa"
+  },
+  {
     "id": "school-fee-finance-platform",
     "title": "EduPay: Transparent Tuition Financing",
     "category": "Education",
@@ -464,31 +490,5 @@
     "executionPlan": "Develop a smartphone‑compatible AI app that analyses sputum smear images captured with a cheap attachable microscope; pilot the MVP in five rural LGAs partnering with local health centers; charge a per‑test fee and secure subsidies from NGOs and government health programs to achieve scale.",
     "competitor": "GeneXpert (Cepheid) – high‑cost lab‑based solution, not suited for mobile low‑resource settings",
     "trend": "AI‑driven mobile health diagnostics are accelerating globally, backed by major cloud investments and growing telemedicine adoption in Africa."
-  },
-  {
-    "id": "permitpal-water-compliance-platform",
-    "title": "PermitPal: Water Compliance Platform for African SMBs",
-    "category": "Climate & Water",
-    "tagline": "SMBs lose hours and revenue juggling water schedules and permits",
-    "dateAdded": "2026-11-10",
-    "whyNow": "Climate‑driven water scarcity is prompting municipalities to tighten allocation schedules, making compliance paperwork increasingly complex for small businesses right now.",
-    "proof": [
-      {
-        "text": "Lagos households spend N45,000 monthly on water due to the worsening crisis",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGJENGFVdW1NbXFjRlVzamRRVzlrVTFGemZaMkRWdE9iUGVneDRSOVlaWGV5d01Kbl9tbUxLZFE2R1lxaGljTEZLckc0a1JFQldQMWZWVEpDenUwUU1uZmdrSjF1cFZYTFdqZWo5YUVSV2RKXzFhUkt2dU1BTmNsbGZ5Ty0wLV9GN3o0MERpVmxmTjBwU0JueQ?oc=5"
-      },
-      {
-        "text": "SMEs are often excluded from sanitation transformation initiatives, despite being on the frontlines",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmFtVTVjUGNkS1RiMUlfS1FRWmp1WnJJMndaQ1lGbmpoS2I5R2pTVE9uMDQ0RjdiWGtYUDVMZVhhS0ZwdU81czFKSUkxTkN2aDVaRkZZR3RWbFBGRGpRT3FHZExQQ0tnYV8zUmVqbTR6aTYxc3RaalZNbS1FdWRwVnBzZHNIYWltRnJ2dl9xeGRhb0lVZTIwSktZSFNjQXlKQjhtZEVFYXhyUkNvdkRiSnAwaFhmNmZFMTBfZDFrS0ZJVTBXX25nWg?oc=5"
-      },
-      {
-        "text": "Water schedules and paperwork are a daily test of keeping a small business open",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWgzUHJFQ2xtdmcxVUdkQWpBUVBnVW5yLWM0eWJNNFJqbGNIakx6MUtjaUNHenRzYzV5Q2VPcllmNGRLRUNyd2RjeWZ5bzR0OG9ZOGNEcUEybjVnT0x2WFZDZDdibXlabUhpN1RZZGRDRndSZkg4ZEJibzA4SXYxSzVPbEtYaDhWUFMxSjVJcXVnRUlDOU9VQVBQa2VEdVF4QUtuZ3dIT2RFOFpfYnFMdDRKQjY3elJtZklDNE9mcUs?oc=5"
-      }
-    ],
-    "marketGap": "There is no dedicated digital solution in Africa that centralises water permit applications, schedules and compliance reminders for small and medium enterprises; they rely on fragmented manual processes and generic document tools.",
-    "executionPlan": "Launch an MVP web/mobile app that lets businesses input their water permit details, view allocation schedules on a calendar, receive automated reminders, and store required documents. Partner with municipal water authorities in Lagos and Johannesburg to integrate API feeds where possible. Pilot with 20 retailers and food stalls, iterate based on feedback, and charge a low monthly subscription plus a fee for each permit filing service.",
-    "competitor": "None exists as a water‑specific compliance SaaS in Africa; the closest alternatives are generic document management tools like Google Workspace, which lack industry‑specific features.",
-    "trend": "Escalating climate‑induced water scarcity is driving stricter regulation and creating demand for tech‑enabled compliance solutions."
   }
 ]
