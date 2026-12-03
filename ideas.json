@@ -1,5 +1,31 @@
 [
   {
+    "id": "rural-diabetes-diagnostics",
+    "title": "Rural Diabetes Diagnostic Kit",
+    "category": "Health-tech",
+    "tagline": "Rural Nigerians can’t get timely diabetes tests, leading to untreated disease",
+    "dateAdded": "2026-12-03",
+    "whyNow": "Diabetes rates are rising rapidly in Nigeria and affordable mobile diagnostics are now cheap enough to reach remote clinics, making immediate action critical.",
+    "proof": [
+      {
+        "text": "Nigeria faces a growing burden of diabetes with a significant treatment access gap.",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc19TemxKSVVpczg2Y19yRTBCV09uR1FEU1p5eTFEVUZkMVZtZ2Nac3h5WmtlQWpBNmhjb3JJUVZJYzBmbUU5WTJudHppcXRfVVVTNTIxYlVJbE9ld0FtUmFkRkt5NVpuOUQ3QlRfZ1RoRk53RlE4aE93UDBtdFpES09FSXNMMThUSTF3NTBKS0FqbVNNYTY2clNtT2hXWWZYLXVYV2hiaVpQcXhia013?oc=5"
+      },
+      {
+        "text": "Israeli innovations are delivering healthcare services to the last mile in Africa.",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TRUEzcExJY3dteENWYmdaYmNLcFNkZWRRRWR1cWZGZWVrUDZQeXY0RXB4WE15ZXdkR1B6c0lVREZ1RzQ0T2g4bGxDMUhNbUozMW5ZVVI1TTZrYm1rcUJUYXZDMHpKSHNZdXc?oc=5"
+      },
+      {
+        "text": "Critical diagnostic and rehabilitation gaps exist across 32 lower‑resource nations.",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZENxR2tXeXlPaEdpYk0yX2xBcEU1alhnVkRSdGdvQXVqbmdwSEtfcXdsVmUxT25hYmFqMTRfVmZ1ZURCOU5fRXo0bHpzN0NCZFFTbXRTd0pKVHlZZU9QY3JJb24zRDJFY2RObm5sRXdqVDBpOVZXR2Nfc1h1X0tQT1VnazJoaDhsem1IWHg2M05oN1N0Q05LaEctTDJKVzRnZy05X0Y3SEdNUmE5T256X3JoQmlYNnNH?oc=5"
+      }
+    ],
+    "marketGap": "No affordable, portable HbA1c testing service exists for primary health centers in Nigeria’s rural districts, forcing patients to travel long distances for labs.",
+    "executionPlan": "Build a low‑cost handheld HbA1c analyzer paired with a subscription of test strips; pilot the solution in two rural states with local NGOs; charge clinics a per‑test fee and sell aggregated health data dashboards to ministries for a sustainable revenue stream.",
+    "competitor": "None offers a dedicated portable diabetes diagnostic service in rural Nigeria; closest alternatives are generic lab referral networks.",
+    "trend": "Mobile health and point‑of‑care diagnostics are expanding across Africa as smartphone penetration and cheap sensor tech accelerate."
+  },
+  {
     "id": "shecofin-women-farmer-credit",
     "title": "SheCoFin: Credit for Women Farmers",
     "category": "Agri-fintech",
@@ -464,31 +490,5 @@
     "executionPlan": "Build a mobile app that lets drivers request fuel, view nearby vetted suppliers, and pay via mobile money. Launch a pilot in Lagos with 50 fleet partners, partner with local fuel depots for inventory and delivery logistics. Monetize through a 5‑10% transaction fee on each fuel order.",
     "competitor": "None exists – current options are fixed‑station purchases with no on‑demand delivery",
     "trend": "Accelerating adoption of mobile commerce and on‑demand logistics platforms across Africa"
-  },
-  {
-    "id": "tbdetect-ai-mobile-screening",
-    "title": "TBDetect: AI‑Powered Mobile TB Screening for Rural Nigeria",
-    "category": "Health-tech",
-    "tagline": "Rural Nigerians lack timely TB testing, leading to hidden cases and preventable deaths",
-    "dateAdded": "2026-11-11",
-    "whyNow": "Nigeria now tops Africa in undetected TB cases, exposing a deadly diagnostic gap, while AI and cloud providers are pouring funding into affordable health solutions for underserved markets.",
-    "proof": [
-      {
-        "text": "Nigeria tops Africa in undetected TB cases as experts warn of deadly diagnostic gaps",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTXRCLWZOZjVUWHE5Mm9JcGtFV045dERUS0RTazc3QXZmcnd5eDhSUVRneG1ZWndhcFZpel9mYjVSeGtRN21wMUlaNDRGSExldC1GdE5zWFNIeGgxdk1EZVJ3aEFDQjJpLW1lQThsVXdfYkVCYU1YT3gxcXZtSHpOUmdwMUxFN29zc05OTjZpbmhJa0hJMFdQMVdMWXF6X1RzX1Rjc1NFZUtzOFc5WE45Q0Fya1M5MkxYZEFLU0FR0gHDAUFVX3lxTE5Xd2l2Z0pkcVFlTkZrM0hTVmhxZ19EazhOZElDcGY1dWU0TlpfMmFIcUR4Ql9OaWZqQWh2UzlFUVEyNlhpd01veWFUaXZUd2xOZFFiMENMcVdwU1pNZk5sTHJiYzlXV2FXT1czVzF5aGFZb0xYcE9CRXg5c3lBMldnLU43UDgza3lmQXdPNUplREgwcnVMLURxSVRkUzRpUkZBVExIeDBwMzNmZWpvLWx0WVJBWHhLMTRyMXlhZHRWTktkVQ?oc=5"
-      },
-      {
-        "text": "AI could help bridge Africa’s healthcare workforce gap",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmtHNVFvaHFUX21jVmNTRUZPVk9FVHRmbWhreXVWeUNpOWJTdDNFS0NDNEpzdnNZZ0JUZk9fUlFQZ1hGeDQ1N1lkbEJVam5hYW85VjY5Yk9CZXd6RFRaYkEyM2pfWHBobUJRZTRuSS1WVlpzZThzdC1PYmIwcW1JM1doaHBRYmpGUEZB?oc=5"
-      },
-      {
-        "text": "AWS Commits $100 Million To Expand AI Use In Healthcare, Targeting Underserved Markets",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa19LaUxiUDVlTzNUYkpXY0x5V3lNbVhjdUxvSmxfV3pCMm14WkV1RHJybXMwR3diZDlLTldQa1pGNk82bU4yNG8wOWlXVHlmUjQyb19UNW1hM3BITEhaemdSWk9zMWxJTkFOMW4ybjh2Rzh2Yi03Zzl2SVZwcDl5QmtHcHV4YmxoSUZ6NWlkWFl5Y0hteVdldHlpSWljWjhpZ0hRUlc4QTAtdw?oc=5"
-      }
-    ],
-    "marketGap": "There is no low‑cost, point‑of‑care TB diagnostic tool that can be deployed in remote clinics; existing GeneXpert machines are expensive and require stable electricity and lab infrastructure.",
-    "executionPlan": "Develop a smartphone‑compatible AI app that analyses sputum smear images captured with a cheap attachable microscope; pilot the MVP in five rural LGAs partnering with local health centers; charge a per‑test fee and secure subsidies from NGOs and government health programs to achieve scale.",
-    "competitor": "GeneXpert (Cepheid) – high‑cost lab‑based solution, not suited for mobile low‑resource settings",
-    "trend": "AI‑driven mobile health diagnostics are accelerating globally, backed by major cloud investments and growing telemedicine adoption in Africa."
   }
 ]
