@@ -1,5 +1,23 @@
 [
   {
+    "id": "transport-allowance-payments",
+    "title": "TransPay",
+    "category": "Logistics & Transport",
+    "tagline": "Guaranteeing workers get their transport allowance on time, every time",
+    "dateAdded": "2026-12-04",
+    "whyNow": "Fuel scarcity and soaring transport costs are hitting Nigerian workers hard, and recent government promises highlight chronic delays in allowance payouts.",
+    "proof": [
+      {
+        "text": "Minister announced workers will receive payment of N70,000 transport allowance in a week’s time",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84N2JkN2otaDJqY25vN0EycURUYU4wcEZGSVJhenRMLXU2NW9mUTdIQlhGSVFaTEg0Z3ZGRFUyd3VESzkzR1o4a19NakxjZw?oc=5"
+      }
+    ],
+    "marketGap": "There is no dedicated digital service that links employer‑provided transport allowances directly to workers’ prepaid transport cards, eliminating cash delays and uncertainty.",
+    "executionPlan": "Develop a mobile app that integrates with payroll systems to load N70k allowances onto prepaid transport cards instantly; start with a pilot of 50 workers in Lagos, charge a small per‑transaction fee, and expand to other firms.",
+    "competitor": "None specific; closest alternatives are generic payroll platforms like Paystack which don’t focus on transport allowances",
+    "trend": "Rapid growth of mobile payment adoption across Africa is enabling new fintech solutions for everyday expenses."
+  },
+  {
     "id": "rural-diabetes-diagnostics",
     "title": "Rural Diabetes Diagnostic Kit",
     "category": "Health-tech",
@@ -468,27 +486,5 @@
     "executionPlan": "Launch an MVP offering modular solar panel and battery kits on a subscription model, installable within a day. Pilot with 20 retail shops in Lagos, charging a monthly fee covering equipment, maintenance, and energy usage. Monetize via the subscription fee and optional add‑on services such as remote monitoring and analytics.",
     "competitor": "SolarHome (pay‑as‑you‑go home solar) – but no dedicated SMB offering",
     "trend": "Rising adoption of renewable micro‑grids and mobile financing across Africa"
-  },
-  {
-    "id": "fuelflex-on-demand-fuel-delivery",
-    "title": "FuelFlex: On‑Demand Fuel Delivery for Transport Fleets",
-    "category": "Logistics & Transport",
-    "tagline": "Truck drivers and fleet operators waste hours and money queuing for fuel amid Nigeria’s scarcity",
-    "dateAdded": "2026-11-13",
-    "whyNow": "With crude oil prices falling, regulators have warned of impending petrol price hikes, tightening fuel availability for transport operators right now.",
-    "proof": [
-      {
-        "text": "Petrol Prices in Nigeria: FCCPC Warns Marketers as Crude Oil Falls Below",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa25jby1uTFBHaUFuc1JsVWF4MWdsYVJxbkRSUGVFTld4N0hiNzdRb1pHeWNYVHI5U0Zxck5Sdm9NbGZNM2g3Zm5qeUd4VkV0Y3c4Z3E0LXg4ZndpUEVKVGV1NW5wWGlVdFFfWjhZMzZVNzhRZ3pBUmp0d252eEl2dHJSb0Q2b3FHZFBOWDFYVkFyUkxVN0wtRXd4LWItdW81LUFwWUI5N0FXSUhjNlNJRW9WekpnSm8wZ2h2MmhUbDBfNUJiY2pkcA?oc=5"
-      },
-      {
-        "text": "Inside Nigeria’s Flight Delay Crisis: Why Grounded Aircraft Leave Passengers Stranded",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTEl5S1VFbk5SdEFZUU5yMjV2M0lzbEpxTENTdUJWT3lwV1E2SDNiOVZWSVlxb3VHLXY5T2Q3M2pYdTdzWlUzYlZWYk5wcWdseWFROEViQmNBdEF1aE9SeFJVd0NUOVRyR1cyZ3FENjRjSWY2QmdKWnh0aFFIMTNoYTlHdEt5TXAyamphT3R3TWl0a3FwN1FwT1hGXzgwcXluV3BGWW9lVWNOa1RqVy04Y1hVMzhtTGFCeUNMQ3Q2RTF3SU4yak0xMzlCQQ?oc=5"
-      }
-    ],
-    "marketGap": "No existing service offers real‑time, app‑based fuel ordering and delivery directly to trucks on the road, forcing drivers to rely on distant stations or wait in long queues.",
-    "executionPlan": "Build a mobile app that lets drivers request fuel, view nearby vetted suppliers, and pay via mobile money. Launch a pilot in Lagos with 50 fleet partners, partner with local fuel depots for inventory and delivery logistics. Monetize through a 5‑10% transaction fee on each fuel order.",
-    "competitor": "None exists – current options are fixed‑station purchases with no on‑demand delivery",
-    "trend": "Accelerating adoption of mobile commerce and on‑demand logistics platforms across Africa"
   }
 ]
