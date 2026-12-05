@@ -1,5 +1,31 @@
 [
   {
+    "id": "mobile-money-fraud-detection-kenya",
+    "title": "SecurePay AI: Real‑time fraud shield for mobile money",
+    "category": "Fintech & Payments",
+    "tagline": "Mobile money users lose cash to fake messages and stolen identities",
+    "dateAdded": "2026-12-05",
+    "whyNow": "Digital payment adoption is surging across Kenya while identity‑theft and deep‑fake scams have spiked, leaving users vulnerable and regulators demanding stronger protection.",
+    "proof": [
+      {
+        "text": "Fake messages, stolen identities fuel rising digital payment fraud in Kenya",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhjVHZlQ3dWdEZMd2FSQlNscDdpLTFJVk10ZHgwU3JLNVBKdmNRRC1NZk9zSGxtS2FCYzRKS3JkUEU4UVlZZ2h0Umg0cXh6ZUVUdTVITHU4aTA2RHJZOWl4X0V6a21tb0JUU2NXcjZKU3FkZFZ5WDQtSm1EaGZEa1o4bC1adDh1d2xoa0lvdi12QVFJdHVkRDBueUZhakFUYnloMFVicFlheWVqZzg0SUY0Sk42clBhVFRFWjZR"
+      },
+      {
+        "text": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3N6NjY4aDBVWDRYV1lUZG9yQUNleDA3Sll1dnZsLWFKeGphYnZUVFlQRmt4MTdyeXo0bWlKZUt5bGE5TmVZR2E5SVZWd3lQSzZ0UEZMb1lQUlVISDEwQ09Eb3ktR2V6bmxtdTlqWVR4OG44QnU4WEdoQ0d4S2R6Tl9xeEJEMU9YRWc5VkNGTG9lcUpVV0RMR3F0QzA2aGQwUzhqYkl6Um9TbUt3RjMw"
+      },
+      {
+        "text": "How Banks Detect Digital Fraud In Real Time",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3czcyQnZueUNmMTlncm1nS1RKd0lfTXY2bmVoVnZUVnB4ODBnZXo2LWdsMXpQMjZpT1QzejJSaVZuTmZFS2FNQTZDMDk4ZGNqUXlQSGVvSEVtdlRUNUNhOVFTejhISEZ6RW9oTg"
+      }
+    ],
+    "marketGap": "Current mobile‑money platforms rely on generic rule‑based checks and lack a dedicated AI service that analyses messaging patterns and biometric cues in real time, leaving a gap for a plug‑and‑play fraud‑shield.",
+    "executionPlan": "Build an API that ingests transaction data and associated SMS/USSD content, runs AI models to flag anomalous language and identity mismatches, and returns a risk score. Pilot with a Kenyan mobile‑money provider for 2 months, charging per‑transaction risk‑assessment fees. Expand to other East African markets and add a subscription tier for merchants.",
+    "competitor": "None offers a standalone AI‑driven real‑time fraud detection layer specifically for mobile‑money ecosystems in Kenya.",
+    "trend": "Rapid growth of mobile payments combined with rising deep‑fake and identity‑theft scams is driving demand for smarter, real‑time security solutions."
+  },
+  {
     "id": "transport-allowance-payments",
     "title": "TransPay",
     "category": "Logistics & Transport",
@@ -460,31 +486,5 @@
     "executionPlan": "Launch an Android MVP that scans installed apps for background data consumption, alerts users to abnormal usage, and lets them set auto‑top‑up rules via carrier APIs. Pilot with 1,000 beta users in Lagos, gather usage data, and refine the AI model. Monetize through a freemium subscription and a revenue‑share partnership with telcos for top‑up transactions.",
     "competitor": "Android Data Saver (built‑in) – no dedicated AI‑optimised solution exists yet",
     "trend": "Rising mobile data demand and cost pressures are driving demand for smarter consumption tools across Africa"
-  },
-  {
-    "id": "solarboost-smb",
-    "title": "SolarBoost: Subscription Solar Power for Small Businesses",
-    "category": "Energy",
-    "tagline": "Frequent blackouts are draining small business profits and forcing costly diesel generators",
-    "dateAdded": "2026-11-14",
-    "whyNow": "El Niño is intensifying grid blackouts and power reforms have failed to deliver reliable supply, leaving SMBs scrambling for backup power today.",
-    "proof": [
-      {
-        "text": "Electricity-starved Nigerians hard hit by El Niño as blackout worsens",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGM3YkhURHAtZ1FYb3RUMWxaUWxLUk5XTmc1WDFsRlljczZYdUVxcmxyVUF3OTRQVGwweF84aUJtTUluUWk2WmtGY1hDZDFsandMR0tyQ1N3dElKYS1vc010NXMybGRMOGZEOVB1VWJBb1JuTVhiUUc5WFlGQXRNY1EwbTIyRXZrWjV3MHV5Q1c5cWZIVWVBbW1CZUpteFdLcGFXSzFnSXo3cTRDaHc?oc=5"
-      },
-      {
-        "text": "Two decades of power reforms, yet Nigerians remain in darkness as households, businesses count their losses",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNlRBV1pEaEdia1pjaVNPMEUtUVMxLUQtcnZ4N2lzNEprS0I5QXQycGZxY1NTSkJYakZuNjFGOVIzNzVicGxTenpQSTZ5M3VsdENhM2RuS0JYa0NCZVNzXy1KaFJvQTZrMXhMclY2WG4zUWtPdXNYOHoyY2pPSDRjV0cwS3ZOU2NYRHhiX2ZkNFRaemNzVVdlWWtkYmxycmdiSjNUbnhoSDZQQXJvVEJBTDJ4NUVQbDV3ZC11cl9MMWFEZG4tNWUzUG1zUjJYa0RSeUxqWk84SlhNUzBjQ2c?oc=5"
-      },
-      {
-        "text": "Incessant power outage: FCT residents turn to alternative power supply",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdE5HdThMY0xfWVJMRXlfc2NnT1ZZa1NKWXFaVlVxOXljLUtlUHJMZV9mMFp0ZFIxN0pObTZ1UjhWT09VaDlKZVNaS3pEby1FR0x5NVRleVI3SThfQ3AzMUFGRTVoSUhkVkxrSFZ3RXplQjQtWW5iSGVLTVhwZDZzb1doZGowYV9rQl9mLW13ZlR5d2kzRXg5NXc5YW9LOURf?oc=5"
-      }
-    ],
-    "marketGap": "There is no affordable, pay‑as‑you‑go solar‑plus‑battery solution tailored to Nigerian small businesses; existing options are costly diesel generators or full‑install solar systems beyond most SMB budgets.",
-    "executionPlan": "Launch an MVP offering modular solar panel and battery kits on a subscription model, installable within a day. Pilot with 20 retail shops in Lagos, charging a monthly fee covering equipment, maintenance, and energy usage. Monetize via the subscription fee and optional add‑on services such as remote monitoring and analytics.",
-    "competitor": "SolarHome (pay‑as‑you‑go home solar) – but no dedicated SMB offering",
-    "trend": "Rising adoption of renewable micro‑grids and mobile financing across Africa"
   }
 ]
