@@ -1,5 +1,31 @@
 [
   {
+    "id": "solarboost-paas-small-retail",
+    "title": "SolarBoost Power‑as‑a‑Service for Small Retailers",
+    "category": "Energy",
+    "tagline": "Unreliable grid cuts sales for small shops; affordable solar‑battery kits keep them running",
+    "dateAdded": "2026-12-06",
+    "whyNow": "Blackouts are killing Nigeria’s frozen food trade and 66% of Band A consumers receive less than eight hours of power daily, making reliable electricity a critical bottleneck. Recent pilots show solar‑powered setups can add up to 69 minutes of trading time per day, proving the technology’s impact now.",
+    "proof": [
+      {
+        "text": "Blackouts are killing Nigeria’s frozen food trade.",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEdSTTVtTDB5UHZqcHZuSFpTY2RSS09maVJiMWxwQWVpRzVqOWsxeDltYkRlRXpBNURzYTZmSkd4ZXU2Z0JreW1zZ1c4ZXRMS1dRT1YzTUlyOXc1bWVpRUdFU04yWmo5OWZBLXJUa2lfbkdjSm9Hd2ZVZi1BaVlrb0RSYW5teUdpb3ZIT1I1Tlp4ZnlxcDd3?oc=5"
+      },
+      {
+        "text": "66% of Band A consumers get less than eight hours of power.",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXhlbXNRQXJrYUtSNXJ0MHowWjRXWF9taVNmQ3VyOGUtYWZHY3Z5OHhvX215S0MzaG01SWlDOHRiUGVDVjlqVmRZMVRxSnlWX1FDazJlQWVWbTVObXUzNTRkRGh1MGljYkcxRDZQXzh3WXhlUmhGakVZRFBFRkVSQmY4aXNIV1hDeWJQZ19lRDJ5NWYtN1ZPb2xSMDd6eGMyRzJSMmNzWXgzbFFGc1lNR3ZiMno?oc=5"
+      },
+      {
+        "text": "Solar‑powered businesses extend trading hours by 69 minutes daily.",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmxNa3c4Y3NJek9xbl93dmV6NWppM2YxZF9YQWtTYmNSckNhX3lLNFh1X0xucHVLV3EyMENlUURBcnh3cENlaFh0UHZrRzJJWmJkX2FwUW9LT0dzNjJsS1NweXRTemtCVzNINE9ha1BHYk5Pa1dfY0NDdzVDc09TVHgySWM3TE50Ymp2MEdFaHZ2SWk5YjE0TmtZSi0?oc=5"
+      }
+    ],
+    "marketGap": "There is no affordable, pay‑as‑you‑go solar‑battery service tailored to small commercial retailers and frozen‑food vendors in Nigeria; existing solar kits require high upfront capital and lack real‑time usage monitoring.",
+    "executionPlan": "Launch an MVP offering a modular solar panel and battery pack on a lease basis, with a mobile app that tracks kWh used and bills per unit. Start with a pilot of 10 frozen‑food stalls in Lagos, partner with local electricians for installation and maintenance, and charge a modest monthly subscription plus usage fees. Scale by adding financing options and expanding to other high‑density market districts.",
+    "competitor": "M‑KOPA (Kenya) provides solar home systems but does not target Nigerian small‑business power‑backup needs",
+    "trend": "Pay‑as‑you‑go renewable energy models and micro‑grid adoption are accelerating across Africa, creating a ready market for commercial solar‑as‑a‑service solutions."
+  },
+  {
     "id": "mobile-money-fraud-detection-kenya",
     "title": "SecurePay AI: Real‑time fraud shield for mobile money",
     "category": "Fintech & Payments",
@@ -460,31 +486,5 @@
     "executionPlan": "Build a mobile MVP that lists vetted affordable apartments and rooms in Lagos, sourced through partnerships with community landlords and NGOs. Offer a simple subscription for renters to access listings and a rent‑to‑own calculator. Monetize via a modest booking commission and premium landlord subscriptions. Expand to include micro‑financing partners for rent‑to‑own schemes after traction.",
     "competitor": "None that focuses exclusively on affordable, verified rentals and rent‑to‑own options in Nigeria (existing portals like Jumia House target broader market)",
     "trend": "Rapid urbanization and rising middle‑class incomes are driving rent inflation across African megacities, making affordable‑rental tech solutions increasingly vital"
-  },
-  {
-    "id": "data-guard-ai-data-saver",
-    "title": "DataGuard: AI‑Powered Mobile Data Saver",
-    "category": "Connectivity",
-    "tagline": "Stop your data disappearing due to hidden app usage and early bundle depletion",
-    "dateAdded": "2026-11-15",
-    "whyNow": "Mobile data prices are soaring and network congestion is worsening, making every megabyte precious. Consumers are increasingly frustrated as background apps silently drain their bundles, creating an urgent need for real‑time protection.",
-    "proof": [
-      {
-        "text": "Subscribers complain that background apps are causing their data bundles to vanish.",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOElSNU42SnJERjhKOGkyQ1Jjd2pkSnNFRWFFVF80TDdYRUI1YjBwV1J5RXRZWVFPQnJ6TS1vTW5PUG5CMlBtcElpYm4ycWZTczYwTThBVEVYZE8tUGNLODMxVFh5cVZFWFQyMFJMQkJZM0I4Y2locHBKUlNqbmlfS0oyNE9SdEdkSEh6VXBrOUdnczF4Y3hDS1ZXa2NLMDRDa2pBTjlzNE1sOS13U1c4eHlibVQ?oc=5"
-      },
-      {
-        "text": "Data bundle depletion is the top complaint among telco users.",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNazc0TjFIeGR4UmVTVk1CLTdRQnNIeHhYZWROV1QwOXFub1Zyc3laM01iVE1DTUt5S2pYOTJ1eDFybmUtNWswbk80Q2JwNkVPb2dwLUp3NWhlanNiSHdQTzFHaWJRbW9DeTNzcXNUSUIzbFBWdnhkRWdVRXMwdHoyNzYxSnlHcHdDem9YckpfTzJFZnJxd0FicHZiRQ?oc=5"
-      },
-      {
-        "text": "Safaricom and Airtel are under scrutiny for premature depletion of data bundles.",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0wyUW1PUC1TSC0wUWZwLVIzMmN2WTRMSFM1SWZVZmp5azRUeFo1S2pUYjRIOUxtOEtJanhQTlFFRGRwb1EyVG41Y0hqYUVRUGtRdVpHNTNKRHF2bmh2RGtqYm8wNVBxSmxfUlA0amhwdmNQeWh3SFB2Ym9sdFZZTWpHTFRfRVNXbnBFdDJrb3luWnNXR0ktdUI0enJPc1RNb240MklycWdBRGthdHRnRmdxTVltX1RHYkdCc2RvVV8wVXdZQlZn?oc=5"
-      }
-    ],
-    "marketGap": "No Nigerian solution currently offers AI‑driven, per‑app data monitoring with automatic top‑up integration; existing tools are limited to generic usage stats or carrier‑only dashboards.",
-    "executionPlan": "Launch an Android MVP that scans installed apps for background data consumption, alerts users to abnormal usage, and lets them set auto‑top‑up rules via carrier APIs. Pilot with 1,000 beta users in Lagos, gather usage data, and refine the AI model. Monetize through a freemium subscription and a revenue‑share partnership with telcos for top‑up transactions.",
-    "competitor": "Android Data Saver (built‑in) – no dedicated AI‑optimised solution exists yet",
-    "trend": "Rising mobile data demand and cost pressures are driving demand for smarter consumption tools across Africa"
   }
 ]
