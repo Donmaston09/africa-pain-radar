@@ -1,5 +1,31 @@
 [
   {
+    "id": "data-guard-app",
+    "title": "DataGuard: Real‑time App Data Usage Monitor",
+    "category": "Connectivity",
+    "tagline": "Nigerians can’t tell which apps are silently eating their data",
+    "dateAdded": "2026-12-07",
+    "whyNow": "With mobile data prices soaring and regulators demanding greater transparency, users are increasingly frustrated by hidden data drains. MTN’s recent move to highlight opaque usage shows the market is ready for a concrete solution now.",
+    "proof": [
+      {
+        "text": "MTN assures customers of transparency in data usage.",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZndFdE90T3NTWUlLeUxVcHI0XzZFMU5nU2E1WmR3OS1QZjFSQkRpMnJxU3VIMW55Y1lZTnNuNUhrM3pZS3dPcmxZTDRmU0gxTUtSWWdGMTA5eGFPdGN3NWZLemtGbVpPRkNFZ2sxd0lUSGI0S1BMTUc2Y3NkN2xCcHBUMTRmU1hiUm1xeDBRX21yUQ?oc=5"
+      },
+      {
+        "text": "MTN identified four apps draining Nigerians’ data fast and unveiled phone settings to change.",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON1c1WEdRUUZVZzFGRlZJenRQN1c5N2JGQTR5bHhjdjdURHBkbGpuUUlKclF0el9mdEZFbHh6dWZycTVTTDJNRjYyT0NRRG40OUNlUzNneTNfRERmeEQwMTJXMXlCVkJQV3RESHdsY1RWcWJCSEh6UUY2ZGJYdHAwUnV6RjVlRS1NM3BVdWRJLUdUZDlxMXljdWRJQ1ctSlB4aXhXOGFqVDd4UUVBVmZmOERwQWVCbU4yN0MtazhQTmlocGZkVWhnQndPWldkZw?oc=5"
+      },
+      {
+        "text": "Mozambique activates telecom tariff audit system to expose hidden charges.",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXRQQ2dzM1dOVkwxaGFXeHI2b0pGYzNNRU9nVGs0WGZCT1p4NjlOcllFV2xRN1didnhFMWdvT3hZZW9XUWFvUnctOHA5TVJlTlQ5NHVlSFJYajYtWkZzMG5vVUtONGk0ZFdsd3doMFBSYXNlZDloNkY5eU95UGxKVzF0LVFEMVdNb1RudUhaRkktZWJ1YXc?oc=5"
+      }
+    ],
+    "marketGap": "No locally‑tailored, real‑time app that shows per‑app data consumption and offers instant throttling or carrier‑linked data‑saving tips for Nigerian users.",
+    "executionPlan": "Build an Android MVP using the UsageStats API to display live per‑app data consumption and send alerts when thresholds are crossed. Partner with MTN to integrate carrier‑level data‑saving bundles and embed quick‑toggle settings. Monetize via a freemium model: basic monitoring free, premium features (detailed analytics, carrier bundle discounts) subscription‑based.",
+    "competitor": "My Data Manager (global) – lacks Nigerian‑specific carrier integration and localized data‑saving recommendations",
+    "trend": "Rising mobile data costs combined with regulatory pressure for transparency are driving demand for user‑centric data‑management tools."
+  },
+  {
     "id": "solarboost-paas-small-retail",
     "title": "SolarBoost Power‑as‑a‑Service for Small Retailers",
     "category": "Energy",
@@ -464,27 +490,5 @@
     "executionPlan": "Develop a mobile MVP that integrates with NELFUND APIs to pre‑qualify students, provides a simple tuition‑installment calculator, and enables schools to receive payments directly. Pilot the app with five Lagos schools, charging a modest processing fee on each loan disbursed and earning revenue from partner schools for enrollment leads.",
     "competitor": "None directly; closest alternatives are general fintech loan apps like Carbon, which do not specialize in education financing",
     "trend": "Rapid fintech adoption in Nigeria combined with rising education costs is driving demand for tailored financing solutions"
-  },
-  {
-    "id": "rent-assist-lagos",
-    "title": "RentAssist: Affordable Rental Marketplace",
-    "category": "Housing",
-    "tagline": "Skyrocketing rents are pushing Lagos residents out of the market",
-    "dateAdded": "2026-11-16",
-    "whyNow": "Lagos rent prices have surged while supply of affordable units remains stagnant, and recent political debate underscores the urgency for concrete solutions to keep low‑ and middle‑income families housed.",
-    "proof": [
-      {
-        "text": "Lagos Debate: oppositions fault housing, rent, taxes as Hamzat defends APC’s record",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVc2SUNUdzFCa0oxdS1wcFZaa3ZGVnB6YmtmRXQtemNQN3VKNlJBR29vOG9kSjhJVVdxZVM3cGtQTHZMbFdTVjl0V2ZLTDVtOHZpMWNySW9FYmZFT0w1a1Q1QTVuN3YzdV9GbWozb21uYXh2ekx1UmwyaGlBOTBRdjF4Sm81M1VRLVVGY053UV9iVnVTNUpVemRaS2gzZXkyZ1FhUFFiZFU4RFdodGZnWjFLMVBPREI4SGh1VnRFSXN4OXc?oc=5"
-      },
-      {
-        "text": "Why more investment is not making housing affordable in Ghana - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM216clcwY2hCQWlBa2VlWXFEeU5tOVhtYWFndkxPdWdkakdMOFdBTWsySkV5cUhTUnZQUmpBeGZPVlN1WjF3TU4xYTN1bmplZ3dMc1lZN1g2VThWYWhPSlk0c2U1dzJXLXRacTJuVC1nNWNiRm9XN0xCNFZ3YTJZZDgzcGxlRWFtblZLbDdEZWtHM19KcS1EOUlyZmh4YnFnREtVONIBqgFBVV95cUxOVWZrUE96WXl2dnZDaTRFazE0OHRGV01TM2lVc0ZwejNqd2U4OVg4YjZJX0ViWTBUWlNLMmNRa0d2Z1pwNHNwUWJ5V1NRblNKVkRJU2ttWW1PQm1tclQ5RVZ0ZzV5N0pDSzlrRk5ZaHpHSGo4a1gyUlBia1dWVDBrVnBheW95VHNNdkdaQ3YwTWw3R3p5bDV3VjBvUEp4NWdWaThrTUNKS2o2dw?oc=5"
-      }
-    ],
-    "marketGap": "There is no dedicated platform that aggregates verified low‑cost rentals and offers rent‑to‑own pathways for Lagos’ low‑ and middle‑income earners, leaving them to rely on fragmented listings and informal brokers.",
-    "executionPlan": "Build a mobile MVP that lists vetted affordable apartments and rooms in Lagos, sourced through partnerships with community landlords and NGOs. Offer a simple subscription for renters to access listings and a rent‑to‑own calculator. Monetize via a modest booking commission and premium landlord subscriptions. Expand to include micro‑financing partners for rent‑to‑own schemes after traction.",
-    "competitor": "None that focuses exclusively on affordable, verified rentals and rent‑to‑own options in Nigeria (existing portals like Jumia House target broader market)",
-    "trend": "Rapid urbanization and rising middle‑class incomes are driving rent inflation across African megacities, making affordable‑rental tech solutions increasingly vital"
   }
 ]
