@@ -1,5 +1,31 @@
 [
   {
+    "id": "solar-drip-kits-women-farmers",
+    "title": "Solar Drip Kits for Women Farmers",
+    "category": "Climate & Water",
+    "tagline": "Women smallholders can’t afford reliable irrigation, limiting their yields and incomes",
+    "dateAdded": "2026-12-08",
+    "whyNow": "Climate‑induced droughts are intensifying water scarcity across Africa, and recent calls from Nigeria and the UN underscore the urgency of affordable water solutions for agriculture. Women‑led farms, like those in Kenya’s Solio settlement, are especially vulnerable and need immediate, scalable irrigation options.",
+    "proof": [
+      {
+        "text": "320 women in Solio settlement, Laikipia County are being empowered with improved access to water and irrigation through climate‑smart agriculture initiatives.",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdEI3aWF4cnJHQW0xcmhqcmpDWUM1NmNfTGdCeWk1S2wxdGttSjVzZEVTX0MwaTBFMElBak92VTNpU091WGl2SUpYVGJFZk1lc2I5eE9pRktZZUNSZlJRaEIxSWVKVkY1OGp3bnpLMF9aNWFrek5ubWw3anFDcS1uNy16a2UzcWJhWl9vZGtpWUdHTmFPa2hhd3ptX213X19WblhNR1BiY01jdEhlWkpVRXB0N29PT2I2UnFhU00xQkF2SVJMM1lnazJSUWNHa2k2MGQ0X3ljdDNMQWl0NHBB?oc=5"
+      },
+      {
+        "text": "Nigeria has called on Western nations to support Africa’s water and sanitation challenges, highlighting a continent‑wide scarcity issue.",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlV0R0ZPY0x0TV9ENzUyWWk1WlJqUkZGRVI2aFBKZlU3MkV3OFdmc0JJSFZlelVSczU4QzJ4a1RRWDNpQXNUei0yMnM5SkUyeFllZjZZRmtSb1A4N0d0SDg3b2RYNmE5QUZXY04wWE54VWd4RjRablU0RWlNbTRJeWxjY3pLQ0JQcXhoc2RxaVFTQ0xCMUYxNGpmbHBGVEp4ZGVWRTd3?oc=5"
+      },
+      {
+        "text": "UN Water Conference emphasized that water is key to prosperity and peace, underscoring urgent need for innovative water solutions.",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlZKeUJoN3JyRlptNXFWSG12b2Joa2FUTTJqQ19FczJ0SER4Z1hJRXNkY1IweFNnTVVOWXZ1Y3kzalMtb25GN2dBZDNWZEV5RnJSa2ozM2g1TmhHVWFLa1h4NFNtbTA3YVcwTW9OQ3JGelN0a2ZIeEo1aUtYYjM0YWJuZlp3ZDBGdmprMWxXYzhWeUNpekZWOUx3?oc=5"
+      }
+    ],
+    "marketGap": "No affordable, pay‑as‑you‑go solar‑powered drip irrigation kits exist that are tailored to women‑led smallholder farms in East and West Africa, leaving a gap for low‑cost, scalable water delivery systems.",
+    "executionPlan": "Develop a modular solar pump paired with a drip‑irrigation kit that can be rented on a water‑usage subscription model. Pilot the solution with 100 women farmers in Kenya’s Laikipia County, leveraging local cooperatives for distribution and training. Monetize through monthly water‑credit fees and upsell premium sensors for crop monitoring.",
+    "competitor": "SolarNow (offers solar solutions but not dedicated micro‑irrigation kits for women smallholders)",
+    "trend": "Rising adoption of climate‑smart agriculture and renewable‑energy‑based water technologies across Africa."
+  },
+  {
     "id": "data-guard-app",
     "title": "DataGuard: Real‑time App Data Usage Monitor",
     "category": "Connectivity",
@@ -464,31 +490,5 @@
     "executionPlan": "Develop a lightweight SDK that plugs into mobile money APIs to analyze transaction patterns with on‑device AI models. Launch an MVP pilot in Nigeria with a partner bank (e.g., UBA) offering free basic alerts and a premium subscription for real‑time blocking. Monetize via SaaS licensing to telcos and a per‑alert fee for premium users.",
     "competitor": "None provides embedded real‑time AI fraud protection for mobile money; the closest alternative is traditional AML reporting services guided by FATF guidelines.",
     "trend": "AI‑enabled cyber threats are rising alongside rapid mobile money adoption across Africa."
-  },
-  {
-    "id": "edu-flex-pay",
-    "title": "EduFlexPay – Flexible Tuition Financing",
-    "category": "Education",
-    "tagline": "Parents struggle to pay soaring school fees without clear, affordable financing",
-    "dateAdded": "2026-11-17",
-    "whyNow": "School fees are climbing sharply, as shown by recent reports, and government loan schemes like NELFUND are under‑utilised due to low awareness and lack of transparency. Immediate fintech solutions can bridge the gap before the next academic year.",
-    "proof": [
-      {
-        "text": "Parents now pay up to N500,000 per term for secondary school fees, a steep increase over previous years.",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkxRRnFtSnZZOW0xMTRLVk5mM3hzZUZmWjZlOTlDZzhUQjBuejRBcnZXWm1DZFgzUlhReWVSR0lUSkhsZ0FMeXUtYkhMSTRPWWdjVWl2QTYzQ2RoTlJyMlowRnAwd3ZMUFJmeF9uTE91UjNqanpYVHpjUjZZRmJlemZkQmZ6RFVjOUpjdVlPaHQ2OXMza2N2U25Yc09hV3PSAacBQVVfeXFMTjFqdGdjSGRQXzc1TGRHRXRUNjBrbElZNjJiYmdBbUdzOU11dWExbG9tRzlOWXRSUkVfQTRfWWF1TUZEQ1NoSnZzTE1mc2RDVzBOZG0xTEo2Z1FQTy1EaWltdVNSRTZOSGNXNUk1anEtODM5TnRwRmU5WnNCVDFKNFhQaDNCQ3dlNGJ6OUI2Y054MlJxOGhWd0VPc0NZbW1yTFIzZExZLW8?oc=5"
-      },
-      {
-        "text": "NELFUND has disbursed N375.28 billion to 1.67 million students but many are unaware of the loan options.",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ2doemVmQndMR0YyaEFkN0ZZWURzLURvbjhidE5qNEVDbXAwYjRac2VhSFpUdG1zWERBSHJJVVJtbk0tNXBHaEFVOUQ4c3dGOWdQQUlDSkN0cE5qeDNuMEVKaldkYkJhZlpNbGRfV2NxVHpyeGhOMENObk5FZTd0RUNqeWF5RUd3alFhRjBrLXRKRkt0TUdYRW13NHR5bE10VzBwYXRZUWY?oc=5"
-      },
-      {
-        "text": "The fund will not publish the names of loan beneficiaries, limiting transparency for prospective borrowers.",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTm1KSXc2ajJ2VDhDei03NnI5dmJOMkJpMDRnVmVZTGpoREViNnZRczdyY09hN1MzcV9FN2tOVDNSNjJweVV5Y1l1dlR0R0NlbXByWW0zTXlXNlFXSFhKTkZEcmNGakttUDhtNldVcFduMWxzdnpFckJPZHVVdVFzcjg3bllNd1U?oc=5"
-      }
-    ],
-    "marketGap": "There is no dedicated platform that aggregates tuition financing options, offers transparent installment plans, and connects parents directly with government loan schemes and scholarships.",
-    "executionPlan": "Develop a mobile MVP that integrates with NELFUND APIs to pre‑qualify students, provides a simple tuition‑installment calculator, and enables schools to receive payments directly. Pilot the app with five Lagos schools, charging a modest processing fee on each loan disbursed and earning revenue from partner schools for enrollment leads.",
-    "competitor": "None directly; closest alternatives are general fintech loan apps like Carbon, which do not specialize in education financing",
-    "trend": "Rapid fintech adoption in Nigeria combined with rising education costs is driving demand for tailored financing solutions"
   }
 ]
