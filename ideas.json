@@ -1,5 +1,27 @@
 [
   {
+    "id": "faculty-housing-coop",
+    "title": "CampusCoop: Affordable Housing for University Staff",
+    "category": "Housing",
+    "tagline": "Lecturers and staff forced to sleep in offices due to a lack of affordable campus housing",
+    "dateAdded": "2026-12-09",
+    "whyNow": "With rising living costs and a wave of private funding for housing, Nigeria’s universities face an acute shortage of staff accommodation, making immediate action critical to retain talent and maintain academic quality.",
+    "proof": [
+      {
+        "text": "UNILAG alumni raised ₦743 million to build housing for lecturers, after reports that 40% of staff sleep in offices.",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHZha3JIN1FqaHhoNXZhYWh5VGJmN0xlaHdGdzd1THBnTkIwMXdGY3ZuWkkxSmxTbHBpMWYtLUc2VzJkQl8td2xaQnlFVFdQRTNEa0dEeTBoSG1fZGFUWVZUVmo2NzhBZXp1am5ZbGtLRGpCdW5aVFlndmlqTm9yUjAxaV9jWTA5bTJxaHZaSFZUODFhWWJ0X0M3OExuNUt1NUJWaFVxVy1SbE9lUTdjOWY0eGxwUQ?oc=5"
+      },
+      {
+        "text": "TETFund identified a 1 million bed deficit in student housing and is seeking public‑private partnerships to address the shortage.",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjl0aWlUcWxtRjRuNDlxVkFzRU1vaW1yUzdvcUJ4aFpjVTVTdzFtemt6ZmlsekdtZl9Nd2NnWUtydVpZQ1NWVVRLcHhfRy1NX1hsWk03Z1RTMzBPc1RxTkI0cFV6alBWSEFlZ3o5WW54ZktZcU05dmlMZnBMLU1MUjBNeDBCQnlzTG9Kenp3ejA3M3BsMElzWkM0R3F4Qk5kamtOVmI3eFh3TVdBUkE?oc=5"
+      }
+    ],
+    "marketGap": "There is no dedicated platform that aggregates, finances, and manages affordable housing specifically for university faculty and staff, leaving them to rely on expensive private rentals or unsafe office sleeping arrangements.",
+    "executionPlan": "Launch an MVP web portal for Nigerian federal universities that lists modular housing units built through alumni‑funded cooperatives. Phase 1: partner with UNILAG alumni fund to pilot 50 units near the campus, handling construction contracts and lease management. Phase 2: expand to other top universities using a revenue model of a 5% management fee on rents and a subscription for landlords to list properties. Monetize further through ancillary services such as furniture rentals and maintenance contracts.",
+    "competitor": "None exists that focuses exclusively on faculty housing; general property portals like PropertyPro serve the broader market but do not address this niche.",
+    "trend": "Accelerating private investment in affordable housing across Africa is creating new financing mechanisms for targeted, sector‑specific housing solutions."
+  },
+  {
     "id": "solar-drip-kits-women-farmers",
     "title": "Solar Drip Kits for Women Farmers",
     "category": "Climate & Water",
@@ -464,31 +486,5 @@
     "executionPlan": "Build a modular kit that combines a 5,000‑litre plastic tank, simple gutter system, and a solar‑powered low‑flow drip pump. Pilot with 20 farms in the Mhlangatane area, collect data on yield improvement, and charge a subscription fee per hectare for water‑as‑a‑service. Scale by partnering with agricultural co‑ops and micro‑finance for upfront kit financing.",
     "competitor": "None offers an integrated, low‑cost rainwater capture and micro‑irrigation service tailored to smallholders; closest is Netafim’s drip systems, which are expensive and not bundled with storage.",
     "trend": "Rising climate‑induced droughts and growing focus on climate‑adaptation agritech are driving demand for resilient water solutions."
-  },
-  {
-    "id": "real-time-mobile-money-fraud-protection",
-    "title": "FraudShield: Real‑time AI Guard for Mobile Money",
-    "category": "Fintech & Payments",
-    "tagline": "African mobile money users lose money to scams because fraud alerts arrive too late.",
-    "dateAdded": "2026-11-18",
-    "whyNow": "With AI now driving over half of cybercrime in Africa and 85% of consumers reporting exposure, the urgency to protect mobile money transactions is higher than ever.",
-    "proof": [
-      {
-        "text": "AI is linked to more than half of cybercrime in Africa",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVowQWdnelZGMkZOc2psdTZCR3p2U3JXczhaWkNaV1pna2UwSHRkYWlaWEFxYWJ3SDlZWkNVclFiNnNiMnloSC1mRHU2ZFoyNFVwYXJBQmZtUC1VVnYySFROeDh5M0l2YXRwTHpkU2Fpa2p2SmNxZEFUbGZoSXZPVG40cUpmMHZHRHJaT2tzNTJoMDYxTTdrcEMxcGJoMWxj?oc=5"
-      },
-      {
-        "text": "85% of consumers report exposure to fraud",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUJEMDhCSFB4RVFqX2VjWjRBZkVOTy15a2FfX1VZWDNfU1dHWHhiY2liZm9FRlh1eXJEb1EwTVMtenY0MnprbXpUQVBhR09NQnZhckhNSnZFa0dvQ0lKWFRXdlhrS21UcUVIQVRYU1lvZzlpMGd1T2dEekxkM3dyR1BGV0ktRXRzVHFVODBCTGRBRWZjSWVmX242T3RiY2c?oc=5"
-      },
-      {
-        "text": "Fraudsters use fake bank messages and cloned websites to trick customers",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHVDTGNPN2d0Z2c0aHVaZjdHTTVoU1JoWmExRG9QWkgyNHFaSVBySW1Fd3dGMjR4QmhLWkhBcGhOOWNHWmpGYTd1S1VydGlIMHhKcllFVHgzaEdfNGdYX0JEZEk5RmJBTWlmZkVHb3Y0MTJJVG1GUFhETTI1MGIwLW9Wanp1X3oydGE4Y2NpVWJaTUpzeDJrb3k2RjA2VG9yMk5veV9ZZlhxY0Ixa0tjdjFXN1pVMnRXcFF0WFZkRQ?oc=5"
-      }
-    ],
-    "marketGap": "Current mobile money platforms rely on slow, back‑office AML reporting and lack real‑time, AI‑driven fraud detection that can instantly warn or block suspicious transactions.",
-    "executionPlan": "Develop a lightweight SDK that plugs into mobile money APIs to analyze transaction patterns with on‑device AI models. Launch an MVP pilot in Nigeria with a partner bank (e.g., UBA) offering free basic alerts and a premium subscription for real‑time blocking. Monetize via SaaS licensing to telcos and a per‑alert fee for premium users.",
-    "competitor": "None provides embedded real‑time AI fraud protection for mobile money; the closest alternative is traditional AML reporting services guided by FATF guidelines.",
-    "trend": "AI‑enabled cyber threats are rising alongside rapid mobile money adoption across Africa."
   }
 ]
