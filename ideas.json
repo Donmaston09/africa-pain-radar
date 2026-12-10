@@ -1,5 +1,31 @@
 [
   {
+    "id": "data-backed-farm-credit-platform",
+    "title": "Data-Backed Farm Credit Platform",
+    "category": "Agri-fintech",
+    "tagline": "Smallholder farmers can’t get loans because banks lack reliable data on their yields",
+    "dateAdded": "2026-12-10",
+    "whyNow": "Kenya’s farm credit gap is acute as new data tools show potential, and investors are eyeing securitisation to unlock capital; widespread mobile and satellite data now make digital credit scoring feasible.",
+    "proof": [
+      {
+        "text": "Younger farmers are turning to new data tools to obtain lines of credit, highlighting a previous lack of access.",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHJVV3dyaHh5bmwwZUxTVXE2YmtQcVBhelRiZWlacFJSb2xKd1pfWkNFb0hJZDAydm5jTWhkMlFYRVNzZDk2Q3paWWc2eFRsVVM1RHMtejJqd3FsSjFhSkF4V0Y5QVdCZGltaHRsaTRISldwN0Rody1YM2xENVVLLUsydU5wQ2h5dkk3QWxQVVl1VGExbTljVzhseDhpX3I5X2c?oc=5"
+      },
+      {
+        "text": "Securitisation is identified as key to unlocking Kenya’s farm credit, indicating that traditional lending mechanisms are insufficient.",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMDFFTmEwcV96S2c0RkZVWVk1SWZnRWxTeXlwcTk0YVNIbDRYN3llNjM5bTVJVlBsWldCUk5raFU4LURhaWtYTF94eDJ3R294dTRVajBXenI4SVZrcXhtN0Q2aklNNHNVa1VSZFUwNFlKUFJ2VjdaS1lVQVZib19UVWRmMWN6RnNZV3BaQ1ktWTAwcWt5OU5pSTdKY1ItR2FWSVBiN1d1dWtDeFRJQ0IwOGNxZE9PbUJCSWI4RkZFY1NvcHRZMjk2ZTI5M29PQQ?oc=5"
+      },
+      {
+        "text": "Sahel Capital’s $500,000 financing to Nigeria’s Winich Farms shows limited, ad‑hoc financing for individual farms, underscoring the need for scalable credit solutions.",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTEFTdjdfUzVub1prS1BFMnN5RUpTTzJfQXJlOEczU0lGU2ZmNmx5UER2VGd5d1VNdVU1SExrYXN6QTdaODFlbUdlNkJzV2c0UXQ4NW5mbUhpRnpUVEpETlh2X1cyQTN2ZUg1M2VGWW9VZl9CWExHdXhBNE04dlo1bzJDSHZyYXpTOVowSGUyWXRlSkFRYzF1eFg5SQ?oc=5"
+      }
+    ],
+    "marketGap": "No platform currently aggregates real‑time farm data to create standardized credit scores and bundles loans for institutional investors, leaving smallholders excluded from formal finance.",
+    "executionPlan": "Develop an MVP that combines satellite NDVI data and input purchase records for a pilot region in Kenya to generate farmer risk scores; partner with a local bank to issue pilot loans based on these scores; earn revenue through a commission on loan origination and a fee for securitising loan pools to investors.",
+    "competitor": "FarmDrive",
+    "trend": "Rise of data‑driven credit scoring and growing interest in agribusiness securitisation across Africa"
+  },
+  {
     "id": "faculty-housing-coop",
     "title": "CampusCoop: Affordable Housing for University Staff",
     "category": "Housing",
@@ -460,31 +486,5 @@
     "executionPlan": "Develop a mobile‑first app that uses alternative data (mobile airtime, satellite NDVI) to generate credit scores, partner with Sterling Bank and World Bank‑linked lenders to offer micro‑loans of $500‑$5,000, and charge a 2% origination fee. Launch the MVP in Kenya’s arid counties and a pilot in Nigeria, iterating the scoring model based on repayment data.",
     "competitor": "None offers a digital credit platform that directly links development‑fund pipelines to farmer‑level micro‑loans; closest alternatives are traditional bank loan desks.",
     "trend": "Digital lending and climate‑adaptation finance are converging, creating a fertile environment for fintech solutions in agriculture."
-  },
-  {
-    "id": "water-scarcity-farmers-ink",
-    "title": "AquaHarvest: On‑site Rainwater Capture & Micro‑Irrigation for Smallholder Farmers",
-    "category": "Climate & Water",
-    "tagline": "Farmers losing crops because they can’t access water during El Niño‑driven droughts.",
-    "dateAdded": "2026-11-19",
-    "whyNow": "El Niño is currently at one of its strongest levels, triggering severe droughts in southern Africa, and climate projections show worsening water stress, making immediate solutions critical for food security.",
-    "proof": [
-      {
-        "text": "Water scarcity and El Niño raise concerns for Mhlangatane farmers",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUdJZTJpNUhhUjBYa2xiaGYybjJFT2JDTGpnRVdKVWZSamRfRWRHbmN3Sk1Ba3dhR0xqOXo1Ymszb0d3SDBfNDZNTk9Cb1VhYm1CYk5oMlpzcDZIelRXSjBiOVBkVktadXcxS1hIZG54RUJJWFJhSml0aEdlTlktMkM2T0lCclpsb2NtUVd1ZDBMNTd0SUZMT1dtSGlLbHlOaWxzTk14TnVrbE5fYVJn"
-      },
-      {
-        "text": "Climate change is worsening droughts across Africa, increasing the frequency of heatwaves and water shortages",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBha2hSMWluWVdKUHpEZUNyTVFmVC1idnd2cFY5eDNxckF6OFE2NGxzb2lSVnNMYlA5aklTVk5CdldkSXpzV3ptX1YxVEdEdG5vaXU2b2FkUHR3QQ"
-      },
-      {
-        "text": "The private sector, especially SMEs, must be included in the sanitation transformation to address water challenges",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEpPYk9ZNnduYURvMXRqRFgzTVhHTVBPUW9FRXRPbjVVMGZWWGluM3luWi1UbVVmWHR0TkMzZVk4U09nNE1WYy1DY2VoSWpKU1FwZDRlX2FCd3FfMFRicUtWQXhmbHYwem1GTEF2aUhNYUJZUnZoNjJrcWJ6Z01Lay1WT21MMGpSNnV3ZnQzVVhjajVBLUU4eWxMNnYwdVU5U0lFYjlVT0Y4OEhTMGkyQi13S052ZHhYSDZoZkpMSThnLTdKUEl3"
-      }
-    ],
-    "marketGap": "No affordable, locally‑manufactured rainwater harvesting kits coupled with low‑cost drip irrigation exist for smallholder farms; existing solutions are either too expensive or require extensive infrastructure.",
-    "executionPlan": "Build a modular kit that combines a 5,000‑litre plastic tank, simple gutter system, and a solar‑powered low‑flow drip pump. Pilot with 20 farms in the Mhlangatane area, collect data on yield improvement, and charge a subscription fee per hectare for water‑as‑a‑service. Scale by partnering with agricultural co‑ops and micro‑finance for upfront kit financing.",
-    "competitor": "None offers an integrated, low‑cost rainwater capture and micro‑irrigation service tailored to smallholders; closest is Netafim’s drip systems, which are expensive and not bundled with storage.",
-    "trend": "Rising climate‑induced droughts and growing focus on climate‑adaptation agritech are driving demand for resilient water solutions."
   }
 ]
