@@ -1,5 +1,31 @@
 [
   {
+    "id": "rural-diagnostic-access-platform",
+    "title": "Rural Diagnostic Access Hub",
+    "category": "Health-tech",
+    "tagline": "Rural clinics lack timely lab results, delaying treatment for patients",
+    "dateAdded": "2026-12-11",
+    "whyNow": "Recent expert warnings about diagnostic gaps and a continent‑wide push on antimicrobial resistance and cancer detection make improving rural diagnostics an urgent priority now.",
+    "proof": [
+      {
+        "text": "Experts identify diagnostic gaps and poor laboratory access as major surveillance challenges.",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlA3ZjVOdDNJTTd6MGVKQU91bVlWTEp0cTB1MDVrLXFXWlVkYUF6MHQxaWxBb0JqZEhhLTBmb2NLUDZMVVN2WUM4Ul9OMXRSMDdNbDdWV2k1YWJTWmxqYV9HMlpXb2dPZm9DRWIxR0FDcklDLXc3N1NmZjM2ZGdLR0ZSbzVKWk51aVk3bzhRM1FnUnpKbC1tOFJlYkpFYk43ZlhMcXlBZUNFTm9H"
+      },
+      {
+        "text": "The recent Global Ministerial Conference on Antimicrobial Resistance highlighted the urgent need for better diagnostic capacity in Nigeria.",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZG92cFV1S3A5aC1PYmYxMmVvVHBSYnF1eHF4aHB5UTBtbVNCYmRuVDFJeFVZSmkzdkIzWm9JTjlISkRCMnZGejJDdGZvQlA3VXBYdkFHcmphZl9oaFNsNDFIRjdNTnpQSWxXNWV4czBmSEFUbWJETjNiTXBIUU4zNlNIWnk4NUNWcERWeUc3S00xRDlibEZmM215eEJ5ckNyeTFQdE55aGdvbUpoLW5FZWxTVHcwLW5V"
+      },
+      {
+        "text": "Pan‑African Parliament leaders are pushing to close cancer and vaccine diagnostic gaps across the continent.",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2tkcTA4OXFRMnFpWmdIYjgtdXE0WEkzamlmN2FYQVBNZ1J0VVk4U0tsSmhvNnJGTkJtZk1CNXVFMlhTeGJRbExZTW82RmhzWkNnSWZFRlVJbkhlVWJLVjB4b25BNXhjcXFoMk5jU0ZhMEdJWTI0TU9FcVhtMEIzSXJHU1duS0x1VnAzUmpZS1hvQjBocVhOcHJFc0d6Qm4ySFNiWnBsMmFrNFFoVnJJRFBYOWRPVUpfc1FfM0xYOA"
+      }
+    ],
+    "marketGap": "No affordable, scalable service currently links rural primary care points with certified laboratories for rapid sample transport and digital result delivery in Nigeria.",
+    "executionPlan": "Launch an MVP that provides a mobile courier network to collect blood and swab samples from rural clinics and deliver them to regional labs, paired with a smartphone app that notifies clinicians when results are ready. Start in three underserved districts, charge a per‑test fee and a monthly subscription for clinics to access the platform. Scale by adding point‑of‑care rapid test kits and expanding to neighboring countries.",
+    "competitor": "None exists that offers an integrated sample logistics and digital reporting service specifically for rural African clinics",
+    "trend": "Growing digital health adoption and heightened focus on antimicrobial resistance and cancer screening are driving demand for rapid, accessible diagnostics."
+  },
+  {
     "id": "data-backed-farm-credit-platform",
     "title": "Data-Backed Farm Credit Platform",
     "category": "Agri-fintech",
@@ -460,31 +486,5 @@
     "executionPlan": "Launch a mobile‑first platform that partners with local micro‑finance institutions to offer short‑term, revenue‑share loans tied to cocoa sales. Pilot in the Ashanti region with a minimum viable product that automates credit scoring using farm data. Monetize via a 5% origination fee and a modest revenue‑share on sales growth.",
     "competitor": "Carbon (formerly Paylater) – broader SME lender but no cocoa‑specific product",
     "trend": "Accelerating digital lending and agri‑tech financing across West Africa"
-  },
-  {
-    "id": "agri-credit-bridge-kenya-nigeria",
-    "title": "AgriCredit Bridge",
-    "category": "Agri-fintech",
-    "tagline": "Smallholder farmers can’t secure affordable credit to invest in inputs and irrigation",
-    "dateAdded": "2026-11-20",
-    "whyNow": "With $102 million already mobilised in Nigeria and Kenya seeking $252 million for irrigation, large funding pipelines are opening, yet individual farmers still lack direct, digital access to these loans now.",
-    "proof": [
-      {
-        "text": "AfDB provided US$102 million through Sterling Bank to support SMEs and smallholder farmers in Nigeria.",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUVrWTEtSUJVRjZhOTRCZW02dy1DWWhZVlh0T1RLZlY4X0hDNHFSN1kxQnZITVN1SDZhQlV5WlFOYkFsRC1JQ0RvN0ZDME1aUmJuMm1IV2RKeWNpb2g0MTBKN3dZTmJpbUdhMEdrWEZ3RTNCUUVwWnZ0UnNYeUhCMHJiU0JCTHpjbWpUSHNrZVVCNndOelY5bkg3aTdSalVFWE9oSW13QQ?oc=5"
-      },
-      {
-        "text": "Kenya is seeking $252 million in World Bank financing to expand agricultural irrigation and strengthen food security for smallholder farmers.",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPckdJNFIzV18yUDRMSWNNdmxvN3VpVzd1dWVSeGw2ZE9TbE9NQmRSbTZRcWtDNWdGcFllZHBBWHNCVk5kQ3hlbVhzM0VYRVkzSDFQWGdTdnhqQWRQUWlyZHJ0bUNjTnVySkZVTXpXelR6cUZkakt6ZkFzNXRRYnZMUDk5T2ROT1FfZGRjcG16SHY5VWVoQlA5dW53MkwtbHMxTC03eFdqb0Naa3F4eUJxSU13NDFwZDdJSk9LNUZKMkF0cURFYkRINWVIclJCNlBYYy04RVMtRWdRZlJFQkNKVUtR?oc=5"
-      },
-      {
-        "text": "Kenya plans to expand Farmer Service Centres in arid and semi‑arid counties to strengthen smallholder agriculture services.",
-        "url": "https://news.google.com/rss/articles/CBMi4glBVV95cUxPcWlUSXJMR3I1eDlsMVZVWXZzalMtLW82Tzk3U1R4NEwxcmFKUzhNUm1nNUxJU1JVeTJ4ZHAxajA5bHQwb1VqNEVFOXhfVEdGRC1CdFNmNUl4d2ZTb1gxVWtGUEl6eHZPb3VLSXlLRnBGZUhMdTB6WTJIX1p0aGhGbzh6eEViMlYzZ3RNdzJFUVFKakZpQ2llbzZuUkFCdmQtNU5JQnc4TWlLbjZzMkoybGRqZDJuUTlOMlY4Zm9zNDIyWlFfUlVSY3ZPTUw0VktZX25JRWl3RmJTdVVLQmVyNzFjSzNIVXBBeWlVa3h2b1lldk42RlpxV2NBdkRLMVRpOWJBX2ZFSUNSR2x1czB0U2ZZcHNBR0xUanVYUGQzWjN0WDhNckxiWG1KRzYzZDNNd3JsUjdVaS01VnV4RF8yTFExWGltZHZ3bzdGZVFRUjVQQTJMeDdUM1JsQlRQLWc1SlRLZ3ZLMTVYbmMtdEJGOEJXdEdCUzFSZ0FEMGthYnlTU3lsZ1d6bGhjSFJFUTNuSnFVMzYtbmE3dW5GOHBlNmJtc2NpUkVvRlpwak00RnEwQlBUR0Y5MUR3Z1ZKZU9jbGUwQlBGU3Q4Rjg1MDczcXRyLWVlaHVBM0hIUVgyYUpmMjJ0VkgxX3VhVnNnY0xfcjFfUWdtWUI2eUNaWmpzeTZoajdiOW9OU21pdlRXZWk0NUpCU1IzMkR3YUNoRm1VdEdlZy1CQk9DZ0FkdGlCbEdxUnl1cTJPdERFVXRBdDlkZVhoVzFOVDVGS3dfUU1jdklMbUdKazhMWDltMjJnSXV3UVFKRW5UNXZfcUpncl9QN3VqTkNGcDRLN0o2eE9paThaZGNrTlpJaGhEeFphQ2VCLWNKQndqOEdjUk9xM0psZzNnM1pMcVp6TzBnVEdhTFN6ME41T1BZR3FRRkE4WVRpRkdxRG90dXQ0cGdDaUROUmFLWXBPYl9hZ1VkaXI4NVp1RjNnbnJjSHU5M29jc2hUU1RzNmp0ZlA2OUh6Sm9RZGhlcnBVY2RKSnZHSmNBYXBQZ1NRT1NhS0RKTDFSOXl2aXRzc1hVc2IzdlpidS1oTFE3UFdRNHBJYnFZdmdOSzB2cUxFQ0JCUUFHNXJWclRFWjF4THFVcTlfTE1FUGo1Ym5OY1NyMmhWTWxGY0pvQjM2V3B5am1Gd292dUZKZXY0dU1EVGFhMm9rMUZwd0RYQzRHOGkxbmF5T3NObWNqa1R6Z1J2SnFzaUlWeWZ2SkJhQ2M1S3J3SUlCVHF4eHpoSk16Ml9wa0x6b25RUGt4cDBpR09KT1MxdEpHY2E5Q3RVRko1RkRxSmtFeEEyVkdmSzh6MUJhUTRTb3IyZ1hEdGxVVmZteGRnSlJSZ09oOEc3Z0pUMW9mTHJMLUxGVFNBZ1lKQ1I1MkVBQUJOOUhFV1NTenJ1eE80Zy1yTFB3UVhvaVhzWGNxNFBycFEwSzZ3aTZyVVpGaDJkNnltcjBqZGtTR3ZDMklkV3h1NEs0THgwR1hFZkNUaGdjN3NRS285RktSZG1iN1dvQU5JY1UxWk9EOG5lUWhTWW9Edk5fanFXTWcyN1I1S0ZaVlZhZjRQeHhadXl0WjZ1c1RSS2xpUU9TeFRuTC00eWU3QnZRSVRkYTVWbzNoVnNrb1RxWC1UQQ?oc=5"
-      }
-    ],
-    "marketGap": "Large development‑fund programmes are channeled through banks and NGOs, leaving individual farmers without quick, low‑cost credit tailored to their seasonal needs.",
-    "executionPlan": "Develop a mobile‑first app that uses alternative data (mobile airtime, satellite NDVI) to generate credit scores, partner with Sterling Bank and World Bank‑linked lenders to offer micro‑loans of $500‑$5,000, and charge a 2% origination fee. Launch the MVP in Kenya’s arid counties and a pilot in Nigeria, iterating the scoring model based on repayment data.",
-    "competitor": "None offers a digital credit platform that directly links development‑fund pipelines to farmer‑level micro‑loans; closest alternatives are traditional bank loan desks.",
-    "trend": "Digital lending and climate‑adaptation finance are converging, creating a fertile environment for fintech solutions in agriculture."
   }
 ]
