@@ -1,5 +1,31 @@
 [
   {
+    "id": "feeclear-transparent-fee-refund-platform",
+    "title": "FeeClear: Transparent Student Fee & Refund Platform",
+    "category": "Education",
+    "tagline": "Students are hit by hidden fees and struggle to get refunds from NELFUND",
+    "dateAdded": "2026-12-12",
+    "whyNow": "With over 8,000 complaints logged in December 2026 and NELFUND facing pressure over excessive fees, the demand for a transparent, automated fee management solution is immediate.",
+    "proof": [
+      {
+        "text": "NANS reports 8,000 student complaints about excessive fees and refund delays",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHNPQmV2bjVDaG9GRnN4ckhrT2otY24zVnNCNlNGQnpGQ1hLY0owOENDWXZzRkRVbUxReGdvZVVwNXBWMXhNT3dZalB2ZDh5V3VPQm84V1NhdTBNSkRoRVdmbHlBbV9GYUt5YlA0RWtwRlRWZ1hpVkNwUnpIWloxWjV6WnViQ01nNFQxd3k3ZXJMVU5MUFFB"
+      },
+      {
+        "text": "NANS opened email channels for NELFUND refund complaints",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1ZZV3M3REw1Tm1waXMwQWZaRUNOZHMxaGREOVlFM1JObmp6X2xFWXlEZF9DUFVTYnhheExVZWI2blJocEVkZlBlemJNTnlRcTR5c0FEX2EwNGd5dWJ0c0E1Nk53QWNZaENxaEF3MVVZbXFwLVR4aDl2ZnZyOFpoeWh2amVBVVYybFdPUU51VUhNemRTWElWMQ"
+      },
+      {
+        "text": "NELFUND threatens to withhold funding over excessive fees as complaints rise",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDdfN09Ta3JKZ095amRlSDVHN0t3T3Y1NG1MZWFSUFh2cXlOTExVZlVWSDBUc2ItaWtQRjk3ZjAxQjJRRFVtOEIyWkpWRXdVNTRUMmdIZDNNNEpVSmZScHY3VU42TjNISXB5dlJNUm8zWXhFUVBDcGtWZ3owZTAwMHpFQ0pVeDUxVGNueG9Ec1prVklIdlppQ19CYzBvZ0hwMTlWSUliZUh0eG1QbEM0VUg4cDY3M0VvMENn"
+      }
+    ],
+    "marketGap": "There is no unified digital platform that lets students track fee payments, verify fee structures, and request refunds instantly; existing processes rely on manual email complaints and opaque university portals.",
+    "executionPlan": "Develop an MVP mobile/web app that integrates with university fee portals and NELFUND APIs to display fee breakdowns, flag overcharges, and automate refund requests. Pilot the solution at five major universities, charging institutions a modest subscription and taking a small transaction fee on successful refunds. Scale nationwide and partner with banks for seamless disbursement.",
+    "competitor": "None directly; closest alternatives are manual email complaint systems and generic fintech payment apps that lack fee transparency",
+    "trend": "Rapid growth of digital financial services in Africa combined with heightened scrutiny of education financing makes fee‑transparent solutions especially timely"
+  },
+  {
     "id": "rural-diagnostic-access-platform",
     "title": "Rural Diagnostic Access Hub",
     "category": "Health-tech",
@@ -464,27 +490,5 @@
     "executionPlan": "Develop a plug‑in edge device that caches transactions offline and auto‑syncs when signal returns, coupled with a SaaS dashboard that alerts agents to connectivity issues. Pilot with 100 agents in Lagos, charge a monthly subscription per terminal, and upsell premium analytics.",
     "competitor": "None – existing mobile network providers do not offer transaction‑level uptime guarantees for POS agents",
     "trend": "Africa’s digital payments ecosystem is expanding rapidly, with agent banking and POS deployments surging across Nigeria."
-  },
-  {
-    "id": "cocoafin-ghana-sme-capital",
-    "title": "CocoaFin: Fast Working Capital for Ghanaian Cocoa Processors",
-    "category": "SME Finance",
-    "tagline": "Small cocoa processors can’t secure affordable loans to upgrade equipment and meet export standards",
-    "dateAdded": "2026-11-21",
-    "whyNow": "Dangote’s announced 500,000‑tonne cocoa processing plant signals a surge in demand for local processing capacity, but Ghanaian SMEs lack the financing to scale quickly. The timing is ripe as digital lending ecosystems are expanding across West Africa.",
-    "proof": [
-      {
-        "text": "Dangote Eyes 500,000‑Tonne Cocoa Processing Investment in Ghana",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1VpSFpaTUZSOXJtSW9yVktSMmVENHZ4NDZaSmFwVUV1b2hwc1NIQzIxMnR4elktTHhaT0xlMWNsNzBuRDhuX1dYM3pLSDhiOFR3UHJTekh0Qk5PWk1jay0wQU1EamtIZEpqVmdLeEpKc3d2M0dScTlDLWhiWjlWS3MtdUtDRm5GY2N5V3hOVE1XNkhua3dj?oc=5"
-      },
-      {
-        "text": "The announcement highlights a massive market opportunity but also underscores financing gaps for local processors",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1VpSFpaTUZSOXJtSW9yVktSMmVENHZ4NDZaSmFwVUV1b2hwc1NIQzIxMnR4elktTHhaT0xlMWNsNzBuRDhuX1dYM3pLSDhiOFR3UHJTekh0Qk5PWk1jay0wQU1EamtIZEpqVmdLeEpKc3d2M0dScTlDLWhiWjlWS3MtdUtDRm5GY2N5V3hOVE1XNkhua3dj?oc=5"
-      }
-    ],
-    "marketGap": "No dedicated, collateral‑light loan product exists for cocoa‑processing SMEs, leaving them reliant on costly informal lenders or unable to expand",
-    "executionPlan": "Launch a mobile‑first platform that partners with local micro‑finance institutions to offer short‑term, revenue‑share loans tied to cocoa sales. Pilot in the Ashanti region with a minimum viable product that automates credit scoring using farm data. Monetize via a 5% origination fee and a modest revenue‑share on sales growth.",
-    "competitor": "Carbon (formerly Paylater) – broader SME lender but no cocoa‑specific product",
-    "trend": "Accelerating digital lending and agri‑tech financing across West Africa"
   }
 ]
