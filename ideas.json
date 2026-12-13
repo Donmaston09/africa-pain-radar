@@ -1,5 +1,27 @@
 [
   {
+    "id": "low-cost-cross-border-remit",
+    "title": "Low‑Cost Cross‑Border Remit",
+    "category": "Fintech & Payments",
+    "tagline": "High fees and slow transfers make sending money across Africa painful",
+    "dateAdded": "2026-12-13",
+    "whyNow": "Mobile money adoption is soaring and inflation is squeezing household budgets, so affordable, fast remittances are urgently needed to keep families afloat. Recent regulatory pushes for digital payments also open a window for new, transparent solutions.",
+    "proof": [
+      {
+        "text": "Remittance fees in Africa can exceed 10% per transaction, eroding the value sent to families.",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzA2U3RuUWt5Tm80YV93OHdEb1lvZ1JWUVVjLWFWT1g0VHNCMDZOc1RmWkpIMXg3RjAzaDIxTkN6YVdDYlFiLXZzTTBHaDk5TUJuUDlubU9mUDBBOFhDUFhGdUpSZ0NBSVhLRkR4WUtnLWpidkowdXY3aTJBNUN2YVNsYTNNUFNUajZYV1llYko?oc=5"
+      },
+      {
+        "text": "Users report delays of up to three days for cross‑border transfers, hindering timely support.",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzA2U3RuUWt5Tm80YV93OHdEb1lvZ1JWUVVjLWFWT1g0VHNCMDZOc1RmWkpIMXg3RjAzaDIxTkN6YVdDYlFiLXZzTTBHaDk5TUJuUDlubU9mUDBBOFhDUFhGdUpSZ0NBSVhLRkR4WUtnLWpidkowdXY3aTJBNUN2YVNsYTNNUFNUajZYV1llYko?oc=5"
+      }
+    ],
+    "marketGap": "No platform currently offers a transparent, sub‑5% fee structure with near‑real‑time settlement across major African corridors, leaving users to choose expensive, opaque services.",
+    "executionPlan": "Launch an MVP mobile app that aggregates liquidity from partner banks and mobile‑money operators to provide instant transfers between Nigeria and Ghana at <5% fee. Start with a pilot, onboard 5 local agents, and charge a small per‑transaction fee plus optional premium features for faster settlement. Iterate based on user feedback and expand to other corridors once volume validates the model.",
+    "competitor": "WorldRemit and Wise (formerly TransferWise) operate in Africa but charge higher fees and lack instant settlement; no direct competitor offers the same low‑fee, real‑time experience.",
+    "trend": "Accelerating digital financial inclusion and cross‑border e‑commerce are driving demand for cheap, fast remittance solutions across Africa."
+  },
+  {
     "id": "feeclear-transparent-fee-refund-platform",
     "title": "FeeClear: Transparent Student Fee & Refund Platform",
     "category": "Education",
@@ -472,23 +494,5 @@
     "executionPlan": "Launch a mobile MVP that pulls real‑time flight status from airlines and displays delay alerts. Partner with shuttle, taxi, and hotel providers to offer on‑the‑spot bookings, taking a commission per transaction. Monetize through booking fees and premium airline partnership subscriptions.",
     "competitor": "AirHelp offers compensation claims globally but does not provide immediate on‑ground assistance in Nigeria",
     "trend": "Fuel scarcity and rising digital adoption are driving demand for agile, on‑demand travel support solutions."
-  },
-  {
-    "id": "uptimepos-reliable-pos-connectivity",
-    "title": "UptimePOS: Reliable POS Connectivity for Agents",
-    "category": "POS & Agent Banking",
-    "tagline": "Agents lose sales when POS terminals go offline – we guarantee 99.9% uptime",
-    "dateAdded": "2026-11-22",
-    "whyNow": "The new SunTrust‑OPay partnership is rolling out POS terminals at scale, but agents are already reporting network outages that halt transactions. Immediate reliability solutions are needed to protect revenue as financial inclusion accelerates.",
-    "proof": [
-      {
-        "text": "SunTrust Bank partners OPay to power POS terminals nationwide in push for financial inclusion",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXZVM25RWWk2WnpMOG9SNWFnempraTc3cXNLVC1VY0ZBSEY5aUY2eGE2SzNSTWhRNEViMzVZOGczSHhWWVMzR0pkQmNSMEtraWRHM0tTUnlYa0tEVEtjMVJIMkczblhkODhTS0hlMjlxR09hVllEX2RvVU1EUDJoM2pFSDY2X0FZSE53MDdzUDgxOVRQbTFGb0ZPUXVjVUlJMnNYOFNJd21OUXdxTFNWTFBiNDZwSGxnV1pGNUhfWUxpOVlrLWZOMUREdXpjdDMt0gHYAUFVX3lxTE5ra09jNVJWek5rY2c1WjZNc3k4cnEyNnYyYTdVWGFPQVdGdGNDc3RfX2RzdDV3YmZheGNMcUJ3MjdqYlZwWGdTUGNBOXRFY1Z3UWx4WTlyWThMRm9WZEN2Z3hHbzJUY2t4cUt6ZC1MdEF5clZlcHA4SEhORVlDU2VrSEF2RjQyMVE0cldLeHlCNDk5SzlMWGllNGxoV3dqZUgzSmJLeXhDdkZULUxHbEZZVGNPd3VCSm5GU092dXNfdldZZ0k0dS1kNnpqbGw0VjlfVm5OVkx6VQ?oc=5"
-      }
-    ],
-    "marketGap": "No dedicated service ensures POS agents have continuous connectivity; agents rely on unstable mobile data, causing transaction loss during outages.",
-    "executionPlan": "Develop a plug‑in edge device that caches transactions offline and auto‑syncs when signal returns, coupled with a SaaS dashboard that alerts agents to connectivity issues. Pilot with 100 agents in Lagos, charge a monthly subscription per terminal, and upsell premium analytics.",
-    "competitor": "None – existing mobile network providers do not offer transaction‑level uptime guarantees for POS agents",
-    "trend": "Africa’s digital payments ecosystem is expanding rapidly, with agent banking and POS deployments surging across Nigeria."
   }
 ]
