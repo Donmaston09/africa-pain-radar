@@ -1,5 +1,31 @@
 [
   {
+    "id": "solar-kit-for-small-shops",
+    "title": "Solar Power Kit for Small Shops",
+    "category": "Energy",
+    "tagline": "Frequent blackouts cut sales – small retailers need affordable solar‑battery kits to stay open",
+    "dateAdded": "2026-12-15",
+    "whyNow": "Nigeria’s grid outages are worsening as businesses collectively generate 7,738MW independently, while solar imports have surged 169%, showing strong demand for off‑grid power solutions now.",
+    "proof": [
+      {
+        "text": "Businesses are ditching the national grid and collectively generating 7,738MW independently",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMG9uczI5ZmV4cFdUUjNsdW5oblIzTVNZMGI3djhpT05vS2tmTnYtcWVreXFkeTQ4U2VzQWxQZkVBbFFRam96MHl6T2JLbEI4NGVzb09JUVMwdnd4Qnl3dm1GczNYUWFVRjRTN1BKQ2s4cFhxRlVrOGFienVPOGNWamVXSFBEZWlS?oc=5"
+      },
+      {
+        "text": "Solar‑powered businesses extend trading hours by 69 minutes daily",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmxNa3c4Y3NJek9xbl93dmV6NWppM2YxZF9YQWtTYmNSckNhX3lLNFh1X0xucHVLV3EyMENlUURBcnh3cENlaFh0UHZrRzJJWmJkX2FwUW9LT0dzNjJsS1NweXRTemtCVzNINE9ha1BHYk5Pa1dfY0NDdzVDc09TVHgySWM3TE50Ymp2MEdFaHZ2SWk5YjE0TmtZSi0?oc=5"
+      },
+      {
+        "text": "Solar boosts profits for 59% of small businesses, according to a survey",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JYVpuOERqSnRfeVhRcHM4MjZPYWptWTN5VF9va1ZZU0RYYzFFdXhPUDlYRXVNaTdReS1BQUpmNW04OGlWUGZYTnkwQzMySHB6eDA3WnFMZ0tDRkJaTk1icVBVUUlsQ3NUeDRWdnJfc3l1eWlFZ3RyZtIBfkFVX3lxTE02RWRCcGhSd3pnTlZOVDhtSEd3ck5xRnYxRUYzZ2tfQlRHYnJuQ1VGc0tDVDVsaDVSMlBVVTBTVXB0UlI2ZTdTanZSak9OZURYcjhIV1ZqMVpiek56T2trckJXY2RVRlNNRU9oRGYyREthdzhveUQ5YjZFOU5uZw?oc=5"
+      }
+    ],
+    "marketGap": "There is no ready‑to‑install, financed solar‑plus‑battery kit specifically designed for small retail outlets in Nigeria, leaving merchants to piece together costly generators or DIY solutions.",
+    "executionPlan": "Launch an MVP offering a modular 1‑kW solar panel with a 5‑kWh battery and a plug‑and‑play inverter on a monthly lease. Partner with local electricians for installation and maintenance, pilot in Lagos markets, and charge a subscription fee plus a small margin on energy savings.",
+    "competitor": "M‑KOPA (Kenya) – no direct Nigerian equivalent for small‑shop solar kits",
+    "trend": "Solar imports have jumped 169% as Nigerians seek alternatives to an unreliable grid."
+  },
+  {
     "id": "low-cost-cross-border-remit",
     "title": "Low‑Cost Cross‑Border Remit",
     "category": "Fintech & Payments",
@@ -472,27 +498,5 @@
     "executionPlan": "Build an MVP smartphone app that captures patient‑reported symptoms and a short video of facial and motor function, then runs a lightweight AI model to flag possible post‑stroke headache complications. Pair the app with a low‑cost handheld neuro‑assessment kit for community health workers. Pilot in two Nigerian districts, charging clinics a monthly subscription per active user while offering free basic screenings to patients.",
     "competitor": "Closest existing offering is generic tele‑neurology platforms such as Babylon Health, but none target post‑stroke headache diagnostics for rural African settings.",
     "trend": "Rapid growth in mobile internet penetration and AI‑driven tele‑health tools across Africa makes remote neuro‑diagnosis viable now."
-  },
-  {
-    "id": "flight-delay-relief",
-    "title": "AirAssist: On‑Demand Support for Stranded Flight Passengers",
-    "category": "Logistics & Transport",
-    "tagline": "Passengers stuck at airports because of fuel‑related flight delays have no immediate help",
-    "dateAdded": "2026-11-23",
-    "whyNow": "Nigeria’s fuel scarcity is causing a surge in grounded aircraft, leaving thousands of travelers stranded daily. With high mobile penetration, a digital solution can be rolled out quickly to meet this urgent need.",
-    "proof": [
-      {
-        "text": "Grounded aircraft leave passengers stranded due to fuel scarcity",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXZBYnRwSnZ1TkhteGxYbzlNbWxWMk5zQ0lUbXBfb0ZQQUZvZ3pITjBiZnMzcmFmLXdNTG9lX3IyUHhQczVhQlIwRlN3QVIwYndCcFZ5N3J2Y1J1Zjg2T0hrUXdINW9PcERJUUtMRWVlTGRrVGU2MUlZV2RBZlQtTWk5VnRVSHNpdmF2WDA0Q1BrRHcxWUtQcWVUQUlVRjVPc2huZmVJQWlWS2ZtdXI2dktyTmhvR3NYYlRkQTJXY3dzMTDSAcsBQVVfeXFMTkxJeUtVRW5OUnRBWVFOcjI1djNJc2xKcUxDU3VCVk95cFdRNkgzYjlWVklZcW91Ry12OU9kNzNqWHU3c1pVM2JWVmJOcHFnbHlhUThFYkJjQXRBdWhPUnhSVXdDVDlUckdXMmdxRDY0Y0lmNkJnSlp4dGhRSDEzaGE5R3RLeU1wMmpqYU90d01pdGtxcDdRcE9YRl84MHF5bldwRllvZVVjTmtUalctOGNYVTM4bUxhQnlDTEN0NkUxd0lOMmpNMTM5QkE?oc=5"
-      },
-      {
-        "text": "Flight delays are rising as Nigeria faces fuel shortages",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXZBYnRwSnZ1TkhteGxYbzlNbWxWMk5zQ0lUbXBfb0ZQQUZvZ3pITjBiZnMzcmFmLXdNTG9lX3IyUHhQczVhQlIwRlN3QVIwYndCcFZ5N3J2Y1J1Zjg2T0hrUXdINW9PcERJUUtMRWVlTGRrVGU2MUlZV2RBZlQtTWk5VnRVSHNpdmF2WDA0Q1BrRHcxWUtQcWVUQUlVRjVPc2huZmVJQWlWS2ZtdXI2dktyTmhvR3NYYlRkQTJXY3dzMTDSAcsBQVVfeXFMTkxJeUtVRW5OUnRBWVFOcjI1djNJc2xKcUxDU3VCVk95cFdRNkgzYjlWVklZcW91Ry12OU9kNzNqWHU3c1pVM2JWVmJOcHFnbHlhUThFYkJjQXRBdWhPUnhSVXdDVDlUckdXMmdxRDY0Y0lmNkJnSlp4dGhRSDEzaGE5R3RLeU1wMmpqYU90d01pdGtxcDdRcE9YRl84MHF5bldwRllvZVVjTmtUalctOGNYVTM4bUxhQnlDTEN0NkUxd0lOMmpNMTM5QkE?oc=5"
-      }
-    ],
-    "marketGap": "There is no local platform that instantly connects stranded passengers with alternative ground transport, accommodation, or compensation services during fuel‑induced flight delays.",
-    "executionPlan": "Launch a mobile MVP that pulls real‑time flight status from airlines and displays delay alerts. Partner with shuttle, taxi, and hotel providers to offer on‑the‑spot bookings, taking a commission per transaction. Monetize through booking fees and premium airline partnership subscriptions.",
-    "competitor": "AirHelp offers compensation claims globally but does not provide immediate on‑ground assistance in Nigeria",
-    "trend": "Fuel scarcity and rising digital adoption are driving demand for agile, on‑demand travel support solutions."
   }
 ]
