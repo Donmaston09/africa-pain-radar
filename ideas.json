@@ -1,5 +1,31 @@
 [
   {
+    "id": "data-guardian-ng",
+    "title": "Data Guardian: Smart Mobile Data Management App",
+    "category": "Connectivity",
+    "tagline": "Nigerians lose data to hidden app hogs and pricey plans, draining their wallets",
+    "dateAdded": "2026-12-16",
+    "whyNow": "A new survey shows 68% of Africans hit a serious limit on data costs, and holiday streaming spikes are pushing prepaid users to spend R279 for uncapped data. With data‑hungry apps silently eating bandwidth, the pain is immediate and growing.",
+    "proof": [
+      {
+        "text": "MTN identified four apps that rapidly consume data and unveiled phone settings to let users change usage habits",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON1c1WEdRUUZVZzFGRlZJenRQN1c5N2JGQTR5bHhjdjdURHBkbGpuUUlKclF0el9mdEZFbHh6dWZycTVTTDJNRjYyT0NRRG40OUNlUzNneTNfRERmeEQwMTJXMXlCVkJQV3RESHdsY1RWcWJCSEh6UUY2ZGJYdHAwUnV6RjVlRS1NM3BVdWRJLUdUZDlxMXljdWRJQ1ctSlB4aXhXOGFqVDd4UUVBVmZmOERwQWVCbU4yN0MtazhQTmlocGZkVWhnQndPWldkZw?oc=5"
+      },
+      {
+        "text": "68% of Africans report hitting a serious limit on mobile data affordability, according to a new DNE Africa survey",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsLTBra0tzMkFaRUlaVi04di1xN0lObnJ6WU5WQlhZWnlUMHAwLWtfb3pEYVZGQWpnQnJ5dUNMTEpiSEwxWVJlcFdWMEE3TzdyeXFseWpPRWFzNG9HY25SZWZLOVo0V2YwTnUyZWpTTjMtWGM?oc=5"
+      },
+      {
+        "text": "Prepaid users can pay R279 for an uncapped mobile internet plan to binge‑stream over the holidays",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFVBeUlfYUtQRWNEa0xoR2x4ZDJvU1RVeWo1STZpMUo5Y2dPZE1EdTFVbkZucUJDTEIydzFmeER1YWdmOFVBTFBzZkVkT0dhQmo4S3RNOElPcV9LbUV3TE5vUHBfdEc3ZXFrelhNQUhPRUg4NlpmUjVobUJqMVBwYzdGTmlBTXBsOUlucEhpSWZZRVhjS3N1c0NZajZpZWdqc2otQWJwSXJMOG5ibjc3T0syckh3XzVJcWptbHJmeThIdkU5"
+      }
+    ],
+    "marketGap": "There is no affordable, real‑time app that automatically identifies and throttles data‑hungry apps while offering carrier‑linked discount bundles; existing phone settings are manual and generic, and current data‑tracker apps lack integration with telecom offers.",
+    "executionPlan": "Launch an Android MVP that reads OS usage stats, ranks apps by data consumption, and lets users block or limit them with one tap. Partner with MTN to embed an API that surfaces discounted data bundles triggered by high‑usage alerts. Monetize via a freemium model: free basic monitoring, paid premium for auto‑throttling, analytics, and revenue‑share on bundled data sales.",
+    "competitor": "My Data Manager (offers tracking but no carrier‑discount integration)",
+    "trend": "Mobile internet penetration and streaming demand are soaring across Africa, intensifying pressure on limited and expensive data plans."
+  },
+  {
     "id": "solar-kit-for-small-shops",
     "title": "Solar Power Kit for Small Shops",
     "category": "Energy",
@@ -472,31 +498,5 @@
     "executionPlan": "Launch a pilot offering plug‑and‑play battery packs with solar charging on a monthly subscription to 10 frozen‑food vendors in Lagos. Build a lightweight IoT platform to monitor charge levels and schedule maintenance. Monetize through a flat monthly fee plus a pay‑per‑kWh usage surcharge once the subscription cap is reached.",
     "competitor": "None offers a dedicated Battery‑as‑a‑Service model for Nigerian SMEs; existing options are diesel generators or one‑off solar installations.",
     "trend": "Rising climate volatility and digital‑first business models are driving demand for affordable, clean backup power solutions across Africa."
-  },
-  {
-    "id": "post-stroke-headache-diagnostics",
-    "title": "NeuroCheck: Remote Post‑Stroke Headache Diagnosis",
-    "category": "Health-tech",
-    "tagline": "Rural patients cannot get timely diagnosis for post‑stroke headaches, risking serious complications",
-    "dateAdded": "2026-11-24",
-    "whyNow": "Stroke rates are climbing in Africa and mobile internet coverage now reaches most rural districts, making remote neurological assessment feasible and urgent.",
-    "proof": [
-      {
-        "text": "Post‑stroke headache diagnosis is severely limited across Africa, with a critical shortage of clinical expertise.",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlF2S0R0aEhUWXVvWWlfcERzUlF0UG9BNEJtVjhkOG5BWm5lRktXWkZnMXZsbGxsS1dVWFZ1M1BsY1doQlBmeEV3UXFrT3hGTWFET2NrekczRmhLVDdwOEpzbUl0OFhsUHZMcjFzQmM0SkxCVDdrQ2hTMV9pUDdBV2FCSWZ0SHNiRzdLVkpIbENxbURXeTlMQjFwZ1dpWEVJOGp1dmxmSUFDLTFHOUd3"
-      },
-      {
-        "text": "Diagnostic and rehabilitation services for coma patients are critically lacking in low‑resource African nations, highlighting systemic gaps in neuro‑care.",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZENxR2tXeXlPaEdpYk0yX2xBcEU1alhnVkRSdGdvQXVqbmdwSEtfcXdsVmUxT25hYmFqMTRfVmZ1ZURCOU5fRXo0bHpzN0NCZFFTbXRTd0pKVHlZZU9QY3JJb24zRDJFY2RObm5sRXdqVDBpOVZXR2Nfc1h1X0tQT1VnazJoaDhsem1IWHg2M05oN1N0Q05LaEctTDJKVzRnZy05X0Y3SEdNUmE5T256X3JoQmlYNnNH"
-      },
-      {
-        "text": "Mobile clinics are delivering eye treatment to 15,000 people, proving that itinerant health services can reach underserved African communities.",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPREMxNV80MGI2RlRwWWdmN05tVnQzVGtmakhJSm9fZjZkRWN0VHdaSkgzeHdrc3RVbzU1OG42TUNOOUhwWjJTaEtXcDdJSmtXdFlNNmREeEM4ZTRkM3Z0d3NTWjNxTUNCN3hqWmwwYUtzeEw0c0NjSXVVOUJIRjJkWUpCQVBIT2RxMFNOMHdHaFljZTVVTFo5emhOMXZaSV9ycERCNTIzQVk0d21TWmVVazJXMVRSeE9QN2lJX19B"
-      }
-    ],
-    "marketGap": "There is no affordable, portable diagnostic solution that enables rural health workers to assess post‑stroke neurological symptoms, forcing patients to travel long distances to hospitals that are scarce and overburdened.",
-    "executionPlan": "Build an MVP smartphone app that captures patient‑reported symptoms and a short video of facial and motor function, then runs a lightweight AI model to flag possible post‑stroke headache complications. Pair the app with a low‑cost handheld neuro‑assessment kit for community health workers. Pilot in two Nigerian districts, charging clinics a monthly subscription per active user while offering free basic screenings to patients.",
-    "competitor": "Closest existing offering is generic tele‑neurology platforms such as Babylon Health, but none target post‑stroke headache diagnostics for rural African settings.",
-    "trend": "Rapid growth in mobile internet penetration and AI‑driven tele‑health tools across Africa makes remote neuro‑diagnosis viable now."
   }
 ]
