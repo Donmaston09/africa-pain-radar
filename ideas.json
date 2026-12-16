@@ -1,5 +1,31 @@
 [
   {
+    "id": "smart-micro-irrigation-nigeria",
+    "title": "Smart Micro‑Irrigation Service for Smallholder Farmers",
+    "category": "Climate & Water",
+    "tagline": "Small farmers can’t afford reliable water for their crops, leaving yields vulnerable to drought",
+    "dateAdded": "2026-12-16",
+    "whyNow": "With climate‑induced droughts worsening across West Africa and Nigeria’s government publicly urging western support for water challenges, farmers need immediate, affordable solutions to keep their fields productive.",
+    "proof": [
+      {
+        "text": "How Climate‑Smart Farming Helped One Couple Build a More Secure Future",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQnlKejk2TV8xZ2l2aDlXMG9oQ2RZZFQ4OTRVdEd4RXV2aHJIRlFMMzZlWEtFZWVzaGw1Z1VIbVNIbnpMTllDWUo0aVcybEpmcEJQWkQ1c19NUnhVMEVCLVBpeDhWQXp4ckVNS1dqR2xBX05ldkp0RmJicmh3eURlNHRn?oc=5"
+      },
+      {
+        "text": "Nigeria Calls On Western Nations To Support Africa’s Water, Sanitation Challenges",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlV0R0ZPY0x0TV9ENzUyWWk1WlJqUkZGRVI2aFBKZlU3MkV3OFdmc0JJSFZlelVSczU4QzJ4a1RRWDNpQXNUei0yMnM5SkUyeFllZjZZRmtSb1A4N0d0SDg3b2RYNmE5QUZXY04wWE54VWd4RjRablU0RWlNbTRJeWxjY3pLQ0JQcXhoc2RxaVFTQ0xCMUYxNGpmbHBGVEp4ZGVWRTd3?oc=5"
+      },
+      {
+        "text": "Energy campaigners push for human‑centred storytelling to drive solar adoption in Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQalQxNzNvNmpiajVSbEF2S2ZvbS1ra0p3cmZFYjQ0TnFrc3ZNX0pGeS1EODlzckZPSUV4eV9QdGZ3NU9qWmJaN3E1cHlWbUxiWjhtZ25iU2dpNkd6dGMzUl91VEZoZURYcjRQQl9kb2E0c2xoLVVoZ2dqNXNhR3dXei1QblluR1VPeF96cE9PRXdVdVhadDc3aHZnQTdWYTBpMDQ5VmltUmtiSGYzUXdDYUxDYUk?oc=5"
+      }
+    ],
+    "marketGap": "Affordable, plug‑and‑play irrigation kits tailored for sub‑hectare farms are virtually absent; existing solutions are capital‑intensive or require technical expertise beyond smallholder capacity.",
+    "executionPlan": "Develop a solar‑powered micro‑pump kit with modular drip lines and a low‑cost moisture sensor linked to a mobile app for scheduling. Launch a pilot with 20 farms in northern Nigeria, charge a modest monthly subscription covering equipment lease and advisory services. Refine the model, then scale regionally while adding data‑driven water‑usage analytics as a premium service.",
+    "competitor": "Netafim (large‑scale irrigation provider) – no direct smallholder‑focused alternative",
+    "trend": "Accelerating shift toward climate‑smart agriculture and renewable‑energy‑driven water solutions across Africa"
+  },
+  {
     "id": "data-guardian-ng",
     "title": "Data Guardian: Smart Mobile Data Management App",
     "category": "Connectivity",
@@ -472,31 +498,5 @@
     "executionPlan": "Build an MVP app that integrates with Nigeria’s and Ghana’s mobile‑money APIs, offering a flat 1% fee and instant settlement; pilot with diaspora users and monetize via transaction fees and a premium instant‑transfer option; expand to additional corridors after validating demand.",
     "competitor": "WorldRemit – higher fees and limited instant settlement",
     "trend": "Rapid mobile‑money adoption and emerging open‑banking frameworks are unlocking cross‑border payment opportunities across Africa"
-  },
-  {
-    "id": "battery-as-a-service-sme",
-    "title": "Battery‑as‑a‑Service for SMEs",
-    "category": "Energy",
-    "tagline": "Frequent blackouts force small manufacturers and food vendors to spoil stock or rely on costly diesel generators",
-    "dateAdded": "2026-11-25",
-    "whyNow": "Nigeria’s grid failures are worsening as climate‑driven heat waves hit, making outages more frequent and costly for businesses right now. Immediate relief is needed to protect perishable inventory and curb operating expenses.",
-    "proof": [
-      {
-        "text": "Manufacturers, frozen food dealers groan as blackouts persist",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1R2cDlYYzRmUmNOUTVfOVlRVmg5OG5SMUJiaTVIQUVrZXdadXR5Nl9feU1SOWgyc2lnTjliQXlHcUhBY1E4NEY5QUdSNFYzWjM0Q0stSzI0dzRCSUNJOTBZbDVlelZiMVlzZEhfY3JBRVFPWTZvQkhXMTV4QlNTb0ZlSEdiMGI3ajlWT0Rn?oc=5"
-      },
-      {
-        "text": "Businesses count their losses as power reforms fail to stop darkness",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNlRBV1pEaEdia1pjaVNPMEUtUVMxLUQtcnZ4N2lzNEprS0I5QXQycGZxY1NTSkJYakZuNjFGOVIzNzVicGxTenpQSTZ5M3VsdENhM2RuS0JYa0NCZVNzXy1KaFJvQTZrMXhMclY2WG4zUWtPdXNYOHoyY2pPSDRjV0cwS3ZOU2NYRHhiX2ZkNFRaemNzVVdlWWtkYmxycmdiSjNUbnhoSDZQQXJvVEJBTDJ4NUVQbDV3ZC11cl9MMWFEZG4tNWUzUG1zUjJYa0RSeUxqWk84SlhNUzBjQ2c?oc=5"
-      },
-      {
-        "text": "When El Niño meets blackout, supply disruptions intensify",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5meE9JR2ZncGJKb3Nxd0EtN1UzdjVOeFlEYXl1R3ZkbDNnMzk2MG9LV2dtMVphN082Q3N4N01FbEVRc3hsNTREcW1OMkRKX2VVdGR6NTQ3bEl4QQ?oc=5"
-      }
-    ],
-    "marketGap": "No on‑demand, subscription‑based modular battery solution exists that lets small businesses secure backup power without large upfront CAPEX or diesel fuel costs.",
-    "executionPlan": "Launch a pilot offering plug‑and‑play battery packs with solar charging on a monthly subscription to 10 frozen‑food vendors in Lagos. Build a lightweight IoT platform to monitor charge levels and schedule maintenance. Monetize through a flat monthly fee plus a pay‑per‑kWh usage surcharge once the subscription cap is reached.",
-    "competitor": "None offers a dedicated Battery‑as‑a‑Service model for Nigerian SMEs; existing options are diesel generators or one‑off solar installations.",
-    "trend": "Rising climate volatility and digital‑first business models are driving demand for affordable, clean backup power solutions across Africa."
   }
 ]
