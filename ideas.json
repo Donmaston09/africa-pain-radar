@@ -1,5 +1,31 @@
 [
   {
+    "id": "campusco-affordable-staff-coliving",
+    "title": "CampusCo: Affordable Staff Co‑Living for Nigerian Universities",
+    "category": "Housing",
+    "tagline": "University staff forced to live in offices due to a lack of affordable campus housing.",
+    "dateAdded": "2026-12-17",
+    "whyNow": "With ₦743 million already mobilised by alumni and a 1 million‑bed deficit in student housing, the pressure on universities to provide staff accommodation is intensifying, making 2026 a tipping point for a dedicated solution.",
+    "proof": [
+      {
+        "text": "40% of lecturers reportedly sleep in offices, prompting UNILAG alumni to raise ₦743 million for dedicated staff housing.",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHZha3JIN1FqaHhoNXZhYWh5VGJmN0xlaHdGdzd1THBnTkIwMXdGY3ZuWkkxSmxTbHBpMWYtLUc2VzJkQl8td2xaQnlFVFdQRTNEa0dEeTBoSG1fZGFUWVZUVmo2NzhBZXp1am5ZbGtLRGpCdW5aVFlndmlqTm9yUjAxaV9jWTA5bTJxaHZaSFZUODFhWWJ0X0M3OExuNUt1NUJWaFVxVy1SbE9lUTdjOWY0eGxwUQ?oc=5"
+      },
+      {
+        "text": "Nigeria faces a 1 million‑bed deficit in student housing, leading the government to explore public‑private partnerships.",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjl0aWlUcWxtRjRuNDlxVkFzRU1vaW1yUzdvcUJ4aFpjVTVTdzFtemt6ZmlsekdtZl9Nd2NnWUtydVpZQ1NWVVRLcHhfRy1NX1hsWk03Z1RTMzBPc1RxTkI0cFV6alBWSEFlZ3o5WW54ZktZcU05dmlMZnBMLU1MUjBNeDBCQnlzTG9Kenp3ejA3M3BsMElzWkM0R3F4Qk5kamtOVmI3eFh3TVdBUkE?oc=5"
+      },
+      {
+        "text": "Women are turning to share‑housing as a grassroots response to the broader affordability crisis.",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUFVWeXBncmdTUXRENXVpdzZnUXRoam9tcWxTUWYtNnNwLUxhZ2R6QVAtSVpCMWpRUktFTWxhYlhnT0dEck1IMFZpMnctSEVRNlNtdmV6MXFRWEtQODc2V1VweDRIaGN4X25pTnVfdHVyRXNNc2lPQUxkUF91SkNyQnFhSTZ4T2d2bmhqY0c5N2lUeVlmTzBoS3RSOFB5cTFGSjVuUHAza181Wm8wbGN6MjB6NlZEQjh3RGRJWVNjbExRLWFReENsRUxVQjhaQVZiNWpmdUNueUEzUGdjcnp0bW1DTjMtSGM4SVl1TEpYM0hIM1gxUFNNS0xn?oc=5"
+      }
+    ],
+    "marketGap": "No dedicated, affordable housing platform exists for university faculty in Nigeria; existing options are ad‑hoc rentals or office sleeping, while private developers focus on student dorms.",
+    "executionPlan": "Launch an MVP that aggregates vacant university‑owned land near campuses and partners with modular construction firms to build low‑cost co‑living units. Start with UNILAG, using the alumni fund as seed capital, and charge a monthly rent plus a service fee for maintenance and community management. Revenue comes from rent and a 5% management fee on alumni‑backed financing.",
+    "competitor": "None directly; closest alternatives are private rental markets and student dorm providers.",
+    "trend": "Rising housing affordability crises and growing alumni‑funded initiatives are driving demand for institutional staff housing solutions."
+  },
+  {
     "id": "smart-micro-irrigation-nigeria",
     "title": "Smart Micro‑Irrigation Service for Smallholder Farmers",
     "category": "Climate & Water",
@@ -476,27 +502,5 @@
     "executionPlan": "Launch a pilot in a Kampala neighbourhood with solar‑powered Wi‑Fi routers that aggregate bulk data from a major carrier. Users purchase micro‑bundles via USSD or a simple app, paying per megabyte. Revenue comes from a small markup on data and optional premium speed tiers. After validation, scale to other cities and add ad‑supported free tiers.",
     "competitor": "Primelink Telecoms (offers cheap broadband but lacks micro‑bundle, community‑router model)",
     "trend": "Digital adoption is rising as 4G coverage expands, yet cost barriers keep the majority offline, creating a timely opening for affordable shared connectivity solutions."
-  },
-  {
-    "id": "low-cost-borderless-remit",
-    "title": "Low‑Cost Borderless Remit",
-    "category": "Fintech & Payments",
-    "tagline": "High fees and delays eat away from African remittances.",
-    "dateAdded": "2026-11-26",
-    "whyNow": "Remittance volumes from the African diaspora are surging, yet users lose up to 10% of each transfer to fees and slow settlement, making affordable, instant solutions urgently needed.",
-    "proof": [
-      {
-        "text": "Cross‑border payments in Africa still suffer from high fees and slow processing times, costing users up to 10% per transaction.",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFd2bnp6a2cxclkzcGU1M0RlRlVOal9WektPYWFRQVp5dUc5N1BibWpGSjFlUnVwTUZCN012UDBBR2QyVFRaOWx3YlFtbGVKWkVmSWlQTFdhdTlwdkxsbTZjTUNCQkZwbldCbWxiMzFVeERsSG1kQmN1azNuU040dVpvM2R2RXB0Nm9jZmhFV1lwOTRpOVpCbnFiNC0?oc=5"
-      },
-      {
-        "text": "The lack of seamless, affordable solutions hampers the flow of money for families and businesses across African borders.",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFd2bnp6a2cxclkzcGU1M0RlRlVOal9WektPYWFRQVp5dUc5N1BibWpGSjFlUnVwTUZCN012UDBBR2QyVFRaOWx3YlFtbGVKWkVmSWlQTFdhdTlwdkxsbTZjTUNCQkZwbldCbWxiMzFVeERsSG1kQmN1azNuU040dVpvM2R2RXB0Nm9jZmhFV1lwOTRpOVpCbnFiNC0?oc=5"
-      }
-    ],
-    "marketGap": "No low‑fee, real‑time platform aggregates multiple mobile‑money networks to offer transparent pricing for intra‑African remittances.",
-    "executionPlan": "Build an MVP app that integrates with Nigeria’s and Ghana’s mobile‑money APIs, offering a flat 1% fee and instant settlement; pilot with diaspora users and monetize via transaction fees and a premium instant‑transfer option; expand to additional corridors after validating demand.",
-    "competitor": "WorldRemit – higher fees and limited instant settlement",
-    "trend": "Rapid mobile‑money adoption and emerging open‑banking frameworks are unlocking cross‑border payment opportunities across Africa"
   }
 ]
