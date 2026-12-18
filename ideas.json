@@ -1,5 +1,31 @@
 [
   {
+    "id": "kenya-farmer-credit-guarantee-platform",
+    "title": "Credit Guarantee Platform for Kenyan Smallholder Farmers",
+    "category": "Agri-fintech",
+    "tagline": "Smallholder farmers in Kenya can’t secure loans because banks deem them too risky",
+    "dateAdded": "2026-12-18",
+    "whyNow": "With climate‑driven yield volatility and rising input costs, farmers need immediate financing, yet banks cite lack of collateral as a barrier. Recent de‑risking initiatives and new agri‑finance funds make the timing ripe for a guarantee solution.",
+    "proof": [
+      {
+        "text": "Innovations such as credit guarantee schemes are highlighted as key to de‑risking African agri‑food finance.",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjdsSGxkYW5JT0NjRld2RWZSRTNwdS1DTVQ2emVZZjZKa05xdGx4M2VPS3lNWkFoSHZNMjhHdGhRSVY2RFlBN0JuYUNZbXlXS2UzVTRvVlV1aGdCSGNSVU9JZFR6a1pjcGZaSzU0WTQteXpCU1ljbDV4QWpNdTYydFhlanlMUlpSZUxNN0kxX2hwUGVqWDFqaUZVLS15b19aWkdjMGpybw?oc=5"
+      },
+      {
+        "text": "AGRA and CGAP have partnered to strengthen inclusive agricultural finance in Kenya.",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnhUMzZRMk5ENlJnZktlM253b1dwWmNpUWV2eGxVV2ktTXdZQ3IyeG1FaE9jOFhJaGhtNGFDODdyYzBsMXRXSkRjWnBMOXh2SEg0WUx5OUJjX0FoWHlpSW1SSEtsRkMwTlAwVGpHalBkN1hIb3J5UnQtSnBRUVJvREQ3T3BuVDd0NVNNakxLc0lrVUxtd3ZiVFd3?oc=5"
+      },
+      {
+        "text": "GSIF Africa has deployed €12.3 million to support African SMEs, underscoring growing funding for agri‑enterprises.",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXhLaEZnWkFScllYNktKalltNzZWYkZweU84S2h2SE1xd3h6WFIyUkJHOXktejdtRlBMSWRpQU0wZE80YUNLMXBsUXlweDhGTXFUb1V3M29XWnNOMVFoeFNvRHhrbmJpY29UV1QxRFRabDAzdnlhTURWN091U0tDelVYUXl5X3d0Q29r?oc=5"
+      }
+    ],
+    "marketGap": "No dedicated, low‑cost credit guarantee product exists for Kenyan smallholders, leaving banks unwilling to lend despite demand.",
+    "executionPlan": "Build a mobile‑first platform that aggregates farmer data, verifies land rights via satellite imagery, and issues digital guarantee certificates to banks. Pilot with two county cooperatives, charge a 1‑2% guarantee fee on each loan, and scale by partnering with regional micro‑finance institutions.",
+    "competitor": "None offers a farmer‑focused credit guarantee service in Kenya",
+    "trend": "De‑risking agri‑finance and rising climate‑smart investment are driving new financing models across Africa"
+  },
+  {
     "id": "campusco-affordable-staff-coliving",
     "title": "CampusCo: Affordable Staff Co‑Living for Nigerian Universities",
     "category": "Housing",
@@ -476,31 +502,5 @@
     "executionPlan": "Launch an MVP web app that scrapes rental listings, tags properties used for Airbnb via public data, and curates a searchable list of affordable long‑term homes. Partner with local NGOs for verification and charge a subscription fee to landlords for premium visibility. Expand to include rent‑to‑own financing options after gaining user traction.",
     "competitor": "None exists specifically; closest alternatives are general property portals like Property24 that do not filter short‑term rentals.",
     "trend": "Digital real‑estate platforms and rising housing affordability crises are converging across African cities."
-  },
-  {
-    "id": "affordable-community-wifi-uganda",
-    "title": "Community Wi‑Fi Microbundles",
-    "category": "Connectivity",
-    "tagline": "Ugandans pay only for the data they use via local shared Wi‑Fi hotspots",
-    "dateAdded": "2026-11-27",
-    "whyNow": "Despite 4G coverage hitting 83% in Africa, 64% of the population remains offline and data costs are driving complaints, making an affordable, on‑demand data solution urgent now.",
-    "proof": [
-      {
-        "text": "Uganda data bundles face complaints over high cost in 2026",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zMXNiOXNMREVEUmV3d2xPbGxYZHhXTTlMSHlFNTNnS3hrQm8xRU5nR0w5LUFFQlpJUDluOWszS1VYdF9GWkdhSVZDekUyS1JXY1B1TGFpRE5tMndHQ1cyT2tWUTM?oc=5"
-      },
-      {
-        "text": "Home internet still costly for most Ugandans",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlE0bnVXWGlrUTJ1YlNPMVp3UTRWQTBJWV9VWHVKOEEyVlBxZUdDeTZ5Z3kyZ2JSblh4cGM3YXdqTnozR09jQV9JNmtERkhCQ0VfZVV0Umg4dkU0WG1jeFFGTzNteFJNNm43enR0OUp4cnhzVEVIT2hVZERiUC1MUGJXTkJ3djNrUWhwbHVqRnpjR29pM0JtanV5LTlQZmVzcmRGTjFFU29TZw?oc=5"
-      },
-      {
-        "text": "Only 28% of Africans use mobile internet",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZcjFLWTN0TVlPTHozNkFpS2pfVEhvMVVhRUhCMzZYeDV2YmlNOHhkWmg3VmM1Z19YN2tnaGpLZnV5VVI0WUowT1NwNnVQLUFua2FOU0Z6QW1xMWMxaHNERGlmUjQ1MjVxQ1RKc0VJazU?oc=5"
-      }
-    ],
-    "marketGap": "There is no low‑cost, flexible data offering that lets low‑income households buy only what they need, especially in densely populated urban areas where individual data plans are prohibitively expensive.",
-    "executionPlan": "Launch a pilot in a Kampala neighbourhood with solar‑powered Wi‑Fi routers that aggregate bulk data from a major carrier. Users purchase micro‑bundles via USSD or a simple app, paying per megabyte. Revenue comes from a small markup on data and optional premium speed tiers. After validation, scale to other cities and add ad‑supported free tiers.",
-    "competitor": "Primelink Telecoms (offers cheap broadband but lacks micro‑bundle, community‑router model)",
-    "trend": "Digital adoption is rising as 4G coverage expands, yet cost barriers keep the majority offline, creating a timely opening for affordable shared connectivity solutions."
   }
 ]
