@@ -1,5 +1,23 @@
 [
   {
+    "id": "fuel-transparency-app",
+    "title": "FuelCheck: Real‑time Fuel Quality & Price Verification",
+    "category": "Logistics & Transport",
+    "tagline": "Motorists lose money to short‑litres, bad fuel and unfair pricing at many Nigerian stations",
+    "dateAdded": "2026-12-19",
+    "whyNow": "Nigeria is experiencing acute fuel scarcity and rising transport costs, and motorists are increasingly vocal about being cheated by stations. Mobile penetration and cheap data now make a crowdsourced verification platform feasible and urgently needed.",
+    "proof": [
+      {
+        "text": "Filling stations cheat motorists through short‑litres, bad fuel and unfair pricing",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFo0R0ZfbzJTSDFObVBsTzh5QVFFRGp6TWNqbkFzSjk3M1NWTzMyUS1udlVxdnJzN1NFaVBaQmYwZGdxYzd3RTlmRXZ2RHBYdXh4eWRxOTRaXzJ3R3pEMkpZSXJSSFh1c3A4NjlsaU9URG9CaW9hNkVfZ0ZfT290SHc1VVFXT2dVR2kzWkdGTWxsSGY5VTEyVVE4T3JaeXJYd2hDdDdMVHVIbkJUTVFwSzkxUE1aQQ?oc=5"
+      }
+    ],
+    "marketGap": "There is no independent, consumer‑focused platform in Nigeria that lets drivers report, verify and compare fuel quantity, quality and price in real time.",
+    "executionPlan": "Build a simple mobile app where users snap a photo of the pump reading and fuel receipt; the app cross‑checks reported volume against price and flags discrepancies. Launch a pilot in Lagos with 500 drivers, partner with a local telecom for SMS alerts, and monetize through subscription tiers for fleet operators and data licensing to regulators.",
+    "competitor": "None exists in Nigeria; closest analogues are GasBuddy (US) and FuelWatch (UK) but they do not cover fuel quality verification in the Nigerian market",
+    "trend": "Growing mobile adoption and demand for transparency in essential services are driving consumer‑powered verification platforms."
+  },
+  {
     "id": "kenya-farmer-credit-guarantee-platform",
     "title": "Credit Guarantee Platform for Kenyan Smallholder Farmers",
     "category": "Agri-fintech",
@@ -476,31 +494,5 @@
     "executionPlan": "Build an MVP that aggregates satellite-derived soil moisture and river flow data for key African corridors, overlaying it with users’ supply-chain routes to generate alerts. First launch in South Africa and Morocco with a subscription model for tiered alerts and consulting add‑ons. Monetize via monthly SaaS fees and premium data packages.",
     "competitor": "None offers a dedicated water-risk SaaS for African supply chains; closest is general climate analytics firms like ClimateAI, but they lack supply-chain integration.",
     "trend": "Climate-related water scarcity is becoming a top operational risk for African businesses as extreme weather patterns intensify."
-  },
-  {
-    "id": "rentguard-africa",
-    "title": "RentGuard Africa: Affordable Rental Marketplace",
-    "category": "Housing",
-    "tagline": "Locals lose homes to Airbnb – we surface affordable long‑term rentals and protect them",
-    "dateAdded": "2026-11-28",
-    "whyNow": "Rising rent prices and a surge in short‑term rentals are displacing low‑income tenants just as digital tools make data‑driven housing platforms feasible.",
-    "proof": [
-      {
-        "text": "Cape Town’s housing crisis is being worsened by foreign investors and the rise of Airbnb short‑term rentals.",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX0VOU3NIVkRkY0U1RGRHS3lmelFrb0pDMk9HdlJXa3NLT2RLVTJZM3VqRDVpOGh5YjFoQWQ1aXhsTzVOWUJvTElXS1JIV21GSFVpYmpMb0FHaVAtWUo2M1hfdFlmYkZCd2w1ZF9xS1hLeUVDR2V3R1FUZm9GcFpRRGdSaUJFc2lzazFrQzBDRDJPSzN0SlFyQUF5ZGRmbGVFYVJjTC1tSVU5VEZYcDIxalVMNUc5VnBPVWZDMEdON0c5R1RyMFplampMUk0yRjRZblFNTlB3"
-      },
-      {
-        "text": "Morocco is looking to European models to address its own housing shortage, highlighting the urgency of affordable housing solutions in North Africa.",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcDFsNjNJRjB6RHlfLUJmV05OYzBuZGZFZFpOX1lBZXBnM1Q0Y0xXMS13Mzl0bW8xTWx4MjlLZEhDNGJxbk0wZ3ZKY1pkd1ZuNW1ZbDlpc21HZEt0Y0ZzcU1uelNGSExMOUx1dGRXcUE0NVpmYk5maG1qclRabmdHQzRfREctdw"
-      },
-      {
-        "text": "Investors are increasingly targeting student housing, turning the accommodation shortage into a profit opportunity.",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWF9zNzRyRWVzenhvdm9ISXdKVmJPS3NYYU1NcG5hVENFUjZrVURldzJydHRNUlE1T3lNaXN3NmtNVi1tZTdoSmpULUpSZFVZYjYtWnZwcmlvYmg5UjdOUHRIYWJheGhXRGN1QTd3d2Vvc2ItX0REeHluNUNqc1ExVQ"
-      }
-    ],
-    "marketGap": "There is no dedicated platform that aggregates affordable long‑term rentals while flagging properties converted to short‑term Airbnb listings, leaving low‑income renters without reliable options.",
-    "executionPlan": "Launch an MVP web app that scrapes rental listings, tags properties used for Airbnb via public data, and curates a searchable list of affordable long‑term homes. Partner with local NGOs for verification and charge a subscription fee to landlords for premium visibility. Expand to include rent‑to‑own financing options after gaining user traction.",
-    "competitor": "None exists specifically; closest alternatives are general property portals like Property24 that do not filter short‑term rentals.",
-    "trend": "Digital real‑estate platforms and rising housing affordability crises are converging across African cities."
   }
 ]
