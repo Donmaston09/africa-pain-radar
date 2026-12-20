@@ -1,5 +1,31 @@
 [
   {
+    "id": "fee-sync-escrow",
+    "title": "FeeSync: Automated Fee‑Loan Sync Platform",
+    "category": "Education",
+    "tagline": "Students forced to pay school fees before receiving government loans, risking cash flow and refunds",
+    "dateAdded": "2026-12-20",
+    "whyNow": "With NELFUND’s new payment system, 8,000 students have lodged complaints about excessive fees and delayed refunds, highlighting an urgent need for a reliable fee‑loan coordination mechanism.",
+    "proof": [
+      {
+        "text": "NANS reports 8,000 students’ complaints about excessive fees",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHNPQmV2bjVDaG9GRnN4ckhrT2otY24zVnNCNlNGQnpGQ1hLY0owOENDWXZzRkRVbUxReGdvZVVwNXBWMXhNT3dZalB2ZDh5V3VPQm84V1NhdTBNSkRoRVdmbHlBbV9GYUt5YlA0RWtwRlRWZ1hpVkNwUnpIWloxWjV6WnViQ01nNFQxd3k3ZXJMVU5MUFFB"
+      },
+      {
+        "text": "Schools have started refunding students who paid their school fees before receiving federal government loans",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTWduUWNyME1IY2NBcDFnUlVPRjNDWUlZZGZpMEkxVUZ3ckZoMld3NW41OEZoVU5kTjF2UWQzblJDQWZuUC1BVVBDVWtieFJ2NHZwd09tbjZWQXg0bXl2YmxEdkFWNFhLa0Q0SzhjMXZRVHJ3ZHRhdVY4QnliM1F1aC1mLVc5bl9fQjBoak11REpyb3VYYTREZE5TMzZzT3BXb3Y5TFdXOHRWSG9CVGU2YzRRNkhMWEtVbUphUXEyUGFmNFAtVWFsWnVVQlg4SFMwTlVvbFc2bGI1RGs"
+      },
+      {
+        "text": "NELFUND introduced a new payment system and opened refund complaint channels",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVUp3QUtHZjJDbll5LWlCa3dvZ0czVzZuOTg1YzVnSWJQWjNvck1WSFdKZG9JNnpOUmJ1OHM4U0FtbDdlc3FoLW5DZEd5WVFVRnE4VWh4d1p0R2RjRFQ4ZWJGZjhBb1lTOG0tbHBuWGwzMWNReV96RXphcXFyUnNyZGllNDlQelZFVnBwRUpn"
+      }
+    ],
+    "marketGap": "No existing solution links government loan disbursement with university fee payment, leaving students to front‑load fees and endure manual, slow refunds.",
+    "executionPlan": "Launch an MVP SaaS that integrates with NELFUND’s API and university billing systems to hold fees in escrow until loan approval, then automatically release payment and trigger refunds if needed. Pilot with two universities, charge a small transaction fee per student enrollment, and later expand to other tertiary institutions across Nigeria.",
+    "competitor": "None offering a dedicated loan‑fee synchronization platform for Nigerian tertiary education (general payment processors like Paystack do not provide this service)",
+    "trend": "Rapid digitalisation of payments and expanding government student loan programmes are converging, creating demand for automated fee‑loan coordination."
+  },
+  {
     "id": "fuel-transparency-app",
     "title": "FuelCheck: Real‑time Fuel Quality & Price Verification",
     "category": "Logistics & Transport",
@@ -468,31 +494,5 @@
     "executionPlan": "Build a mobile MVP that connects parents with partnered schools to set up zero‑interest, short‑term installment plans synced to term dates. Pilot with 5 schools in Kano and Jos, integrating a simple credit‑scoring model based on parental income verification. Monetize through a modest service fee on each installment and a commission on successful scholarship matches.",
     "competitor": "None offers education‑specific tuition financing; general fintechs like Paystack handle payments but not structured school fee loans.",
     "trend": "Rapid fintech adoption across Africa is enabling new credit products, while rising education costs are driving demand for affordable financing solutions."
-  },
-  {
-    "id": "water-risk-analytics-supply-chain",
-    "title": "AquaChain: Real-time Water Risk Intelligence for African Supply Chains",
-    "category": "Climate & Water",
-    "tagline": "Businesses lose money when water shortages disrupt their supply chains.",
-    "dateAdded": "2026-11-29",
-    "whyNow": "Increasing El Niño activity is intensifying droughts across Southern Africa, and recent reports show supply chains are already feeling water stress, making immediate risk visibility essential.",
-    "proof": [
-      {
-        "text": "Africa’s supply chains face growing water risks",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUR6NW1Zbk52SjdmU09fVW1sOXVkWXhvQW1vSlBReFlNclJ0QUhOQ3NrNWQyQkR6eTFZOEM5cUxBR3pNWHFxbGZkbzA4bzBDSkU5TjZtbVMtWnJzT01vQThHWlBSajFmaEhfamFrOTdnNUwwWkdyNFdkRi1FdVlDVDZqU3ZvV0JVa1R3Z2ttU3RmR3RuUmlRb1o1c3I0SGJNbFJLbWM5cE13dGVKcVpySWllZ3E?oc=5"
-      },
-      {
-        "text": "South Africa faces a climate resilience test as El Niño threat grows",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjBnRXZ5RjZWX21pYmhDN1JtUjVjSGEzMXVzSTRlZ3Y2ZTI4NEd4aHpTTjBPbE1jTVlMYUtuUzFNazNqalFvYkg1UkhFeGdOOThwX19LMHBoLTNaQnNYUWVvX05pY2ZuZkNJV2x0T3ladnJZeDZ2MHpFdFpsbUV3ZWFVV0tXRl9sZERNWmNCTEFDWkl5bU5XUGFwYndfc0R1R1AtSmJ1RlpvVnJxZHlnMw?oc=5"
-      },
-      {
-        "text": "Morocco secures €434m AfDB backing to link governance reform to climate resilience",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHozUV9TWGo5emxIenlqbXdVUlhOaGFXeVV5VkVONnZzckt5ejBva1hFaHFFNXg0R2RrTVdHd2Q5OFlLcFlwMnZNMUs2eWxEX2RkQ2hKc1JBQ2JhRi1OTTRtNjNEbjQ5VUdxS3VfYkZSZy1feEFkaTJUbmJTWnFtdGYwZWN5SURFc1pSdG1LMFlHVTFNenlORXk2aTI3Vk1UMjkzNlZXbFU?oc=5"
-      }
-    ],
-    "marketGap": "There is no affordable, localized platform that provides SMEs and larger firms with actionable, real-time water scarcity forecasts and mitigation recommendations for their specific supply routes.",
-    "executionPlan": "Build an MVP that aggregates satellite-derived soil moisture and river flow data for key African corridors, overlaying it with users’ supply-chain routes to generate alerts. First launch in South Africa and Morocco with a subscription model for tiered alerts and consulting add‑ons. Monetize via monthly SaaS fees and premium data packages.",
-    "competitor": "None offers a dedicated water-risk SaaS for African supply chains; closest is general climate analytics firms like ClimateAI, but they lack supply-chain integration.",
-    "trend": "Climate-related water scarcity is becoming a top operational risk for African businesses as extreme weather patterns intensify."
   }
 ]
