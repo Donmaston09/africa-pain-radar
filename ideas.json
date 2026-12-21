@@ -1,5 +1,31 @@
 [
   {
+    "id": "secure-momo-link-guard",
+    "title": "SecureMoMo Link Guard",
+    "category": "Fintech & Payments",
+    "tagline": "Consumers lose money to fake mobile money checkout links",
+    "dateAdded": "2026-12-21",
+    "whyNow": "Scams using counterfeit MoMo checkout pages are surging across Ghana and Nigeria, especially during the festive season, costing users thousands daily. Immediate protection is needed before fraud erodes trust in mobile money platforms.",
+    "proof": [
+      {
+        "text": "KFC Ghana's scam alert trends on X over MoMo checkout pages",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aRXNNWVZabGROMTc5Y3dlZmRtUE1GckZyZkNyd3F6VnRQb3ctbDh1bmJfZUZmUFdjYnBiUUppQTdtRkZldXZkQUNiaFZVMkpaNHdrX2RTVnlqUkxZUzRSQlBIakl3cUZ2?oc=5"
+      },
+      {
+        "text": "Fraud threatens Ghana Digital Finance, MTN MoMo CEO Warns",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUEZTMmdZTVZsbXYzcmdKVzRWaUVseFZCSlUyZU9IcFY1cUtsUndUNDJPYkJLVTEycldTRlFwWkFtdVU4eGM5VXRUd201SGFNNkxjYXB3NDRZLU05a1JWdmEtUm9rblZlc0xGYWlBX05ySHhycm8zRGlLbEYyT2s?oc=5"
+      },
+      {
+        "text": "Cybercrime costs Africa $484M as digital defenses lag",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTld2aVRnLTFlaHp4MlVHVVk0X1J2WnEwU0FNYjNMYjFkM0RoVUNnYlJWNzhCcEM4NE1CVlFBd1hRWU5iamZueVFMd2hVSC1qX2IxVFpJbTUyd2RtRzNmb0ZFaGYyZG0xcldiZFhicmdnRFlPa21hX3Azd3NFRjUyY3ZRSUNMSmFBY2dQMDZvMG9tNjBQZFZ0ekN2cFY5VElLTVpmMnBGcGExb3kyOUxWTGRIRzMzMGlpX1JHTQ?oc=5"
+      }
+    ],
+    "marketGap": "No existing service offers real‑time verification of mobile money payment links or alerts users to counterfeit checkout pages, leaving merchants and consumers exposed.",
+    "executionPlan": "Launch an MVP as a browser extension and USSD shortcut that checks a payment link against a verified merchant registry and flags anomalies. Partner with MTN MoMo and other operators for API access, start with Ghana’s high‑risk merchants, and charge a monthly subscription to merchants plus a small verification fee per transaction.",
+    "competitor": "None offers a dedicated African mobile‑money link verification platform; closest alternatives are generic fraud‑alert services that don’t integrate with MoMo ecosystems.",
+    "trend": "Rapid growth of mobile money usage across Africa is outpacing security measures, driving a surge in payment‑link fraud."
+  },
+  {
     "id": "fee-sync-escrow",
     "title": "FeeSync: Automated Fee‑Loan Sync Platform",
     "category": "Education",
@@ -468,31 +494,5 @@
     "executionPlan": "Launch a mobile‑first loan marketplace that uses farm productivity data and satellite imagery to assess creditworthiness of women farmers. Partner with Equity Group to pilot the product in Kenya, offering short‑term cash loans plus equipment leasing bundles. Monetize through interest rate spreads and a small service fee on equipment rentals, scaling to other East African markets as data models improve.",
     "competitor": "Tulaa (generic agri‑fintech platform) – no dedicated women‑focused credit solution",
     "trend": "Growing emphasis on gender inclusion in agriculture and rising private‑sector financing initiatives across Africa"
-  },
-  {
-    "id": "school-fee-finance-platform",
-    "title": "EduPay: Transparent Tuition Financing",
-    "category": "Education",
-    "tagline": "Parents can afford school fees without hidden charges or impossible lump‑sum payments",
-    "dateAdded": "2026-11-30",
-    "whyNow": "Public outcry over steep school fees and accusations of greedy fee collection are intensifying, while Kano’s N3 billion scholarship program shows massive demand for affordable education financing. The convergence of fintech growth and urgent parental concerns makes a dedicated tuition financing solution timely.",
-    "proof": [
-      {
-        "text": "Ahmed Musa says he collects fees because of school operating costs, sparking accusations of greed.",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM05BRVFoclJTVFVtM2kyd1NHYmxGdnh3TXp6bS1JbFVSc0JzejM2ZkthRTJ5SDRVNTBjTVB4TzhKbVg0WC15bGZpdlphTmlLV2ZpM2pDR3B6VTZsNERTdGRHekRzM0szNWtjQWoxZTl2RGpVVmVGb3RpTFd5VDNHMmdad3lPZkhuYnNuUjk4MV92Z1NiN0VNelpjdXBPdGt4R05HN0RfU2ZlNkVLM0FlVXNoaUhrUXQ0OElxZkVB?oc=5"
-      },
-      {
-        "text": "Nigerians are debating the high cost of school fees, with many calling them unaffordable.",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcE9aRGthOXBxNFJwUmVaeGIwNjQ5SS16YXA3anJtbWpFMzFDY1RiZXJmWjBlVlNSXzl1eF9rY2N0RXV1ZnBxX01WbkpWT3dLYk93MWIza0J6SDZSYXhneUExOF9CSndxOUtKTjhfUWlvTVdkN2REeWFWN2ZxQjJFX3Z5US1HbERKck5VbjY1NkhYMG5xcnY5RjhXUlV6OU1YRHdrbjVHbWZpcFB1RUE4SnoycFlHQTUtT1d2RUU3bExyZw?oc=5"
-      },
-      {
-        "text": "Kano state has allocated N3 billion to fund scholarships for 120,000 students.",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmkzUTdVekpkek5kXzE3dHZ5UW5uQllFYTBiOU9yeXR4a0J5Ym1hV3RXTERQczRMd290UE1ER21SaFYzX3RCVkxtREpZaHhybUFKMjVDeVQyeHRrR0YxUnV0VFRHWDI0U3ZLcy1DUXgzcmxyTXFmV0pRTlFsMlF5Vy01ano2aktTUGc?oc=5"
-      }
-    ],
-    "marketGap": "There is no dedicated platform in Nigeria that offers transparent, low‑interest installment plans or scholarship‑matching services specifically for school tuition, leaving parents to rely on ad‑hoc loans or pay full fees upfront.",
-    "executionPlan": "Build a mobile MVP that connects parents with partnered schools to set up zero‑interest, short‑term installment plans synced to term dates. Pilot with 5 schools in Kano and Jos, integrating a simple credit‑scoring model based on parental income verification. Monetize through a modest service fee on each installment and a commission on successful scholarship matches.",
-    "competitor": "None offers education‑specific tuition financing; general fintechs like Paystack handle payments but not structured school fee loans.",
-    "trend": "Rapid fintech adoption across Africa is enabling new credit products, while rising education costs are driving demand for affordable financing solutions."
   }
 ]
