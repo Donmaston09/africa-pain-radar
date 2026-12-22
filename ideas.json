@@ -1,5 +1,27 @@
 [
   {
+    "id": "rural-diagnostics-access",
+    "title": "Rural Diagnostics Hub",
+    "category": "Health-tech",
+    "tagline": "Rural communities can’t get basic lab tests without traveling miles",
+    "dateAdded": "2026-12-22",
+    "whyNow": "Mobile phone penetration and donor focus on primary care now enable low‑cost point‑of‑care labs, while post‑COVID‑19 health systems have exposed stark diagnostic shortages in villages.",
+    "proof": [
+      {
+        "text": "Nigeria’s MSME financing gap is $121bn",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jMm1fbWh1aTU2Szc2UEhBeHhiM21VUlVCbEdKU0RjejExdkJ0WGRkX1RTUDF0Ylc0aXJFM0Z5dV9HSzl2YW9XVDY5TmNzRzZKcWVGTk5qOUx2Vm1ObEtnODdhSm5TcWU3eldvR0ZiWGhNNG8z?oc=5"
+      },
+      {
+        "text": "The real measure of health care innovation is how many lives it reaches",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR3VSejNBbHpLYm5LUUZaZzJWU0JrMFRmcFpGejVZWUoxbXZSNjJ3NVk5SUNPMGZLQmhXVGZQaHA5TlZuYnpDeDktRkxaeXQ1a0hVakEzNk5yeEFKSThvRVkzZ0ZnOXBLRlZnMVV4SDNuU1VtZ2dvQVhnNHR6dmNIam0tTU5EazVIcV94Y0w4azMydGIzNFdKVjZCYVRsUXdBenRqTkpJeWg1QjNXM0Nra3hwTUdiUGdCUEhONXlKZVhRSEltcFl5M096TUxVV09jSHk2eWJ6dUpyWGc3dU5MYVh3?oc=5"
+      }
+    ],
+    "marketGap": "There is no affordable, portable diagnostic service network for villages; existing labs are city‑based and expensive, leaving rural patients without timely tests.",
+    "executionPlan": "Develop a mobile kit with a handheld blood analyzer and a cloud‑based reporting app; train community health workers to run basic tests; launch a pilot in three Nigerian villages charging a per‑test fee while securing NGO subsidies; monetize through test fees and data services to health insurers.",
+    "competitor": "None offers a fully mobile, point‑of‑care diagnostic network in rural Africa; the closest alternative is mPharma’s drug‑distribution platform, which does not provide on‑site testing.",
+    "trend": "Growth of portable medical devices and tele‑health adoption is making decentralized diagnostics feasible across Africa."
+  },
+  {
     "id": "secure-momo-link-guard",
     "title": "SecureMoMo Link Guard",
     "category": "Fintech & Payments",
@@ -468,31 +490,5 @@
     "executionPlan": "Build a low‑cost handheld HbA1c analyzer paired with a subscription of test strips; pilot the solution in two rural states with local NGOs; charge clinics a per‑test fee and sell aggregated health data dashboards to ministries for a sustainable revenue stream.",
     "competitor": "None offers a dedicated portable diabetes diagnostic service in rural Nigeria; closest alternatives are generic lab referral networks.",
     "trend": "Mobile health and point‑of‑care diagnostics are expanding across Africa as smartphone penetration and cheap sensor tech accelerate."
-  },
-  {
-    "id": "shecofin-women-farmer-credit",
-    "title": "SheCoFin: Credit for Women Farmers",
-    "category": "Agri-fintech",
-    "tagline": "Women farmers can’t get the credit and equipment they need to scale their higher‑yield farms",
-    "dateAdded": "2026-12-02",
-    "whyNow": "Women smallholders are already delivering 18% higher yields per hectare, yet they face a chronic credit and equipment gap that stalls growth. New financing partnerships and gender‑focused agricultural initiatives are emerging, making it the right moment to launch a dedicated solution.",
-    "proof": [
-      {
-        "text": "Women farmers earn 18% more per hectare despite smaller farms",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXNzclVpTXBhUG9nSlc0YTBJVThybDN6anZNcFVibXVIdWhzT1JEckpLMWlhUTQ4NVIzZDBwdm41R0ZHR1hJdnlsVi1qamdPWjlIT25XbXdsclNHTkcycDdETWJDRHNxd24tWTFiUk5rNm5UWUJtVGxBaWJ5Q1lFRm9DQ0ZuSkVPQlczS3BFc3lNY0RLRHQ5dVFVMnd4V3otVTBDaFZWTkVPVUdE?oc=5"
-      },
-      {
-        "text": "Lack of Credit, Equipment Limits Women’s Gains in Agriculture",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLVFIWmYyRmR4NVNPUXI1Q3lyNGpNWEFTMWRTMUNrMjR5TXBlVXJocmJhbzlDSlo1ZjhwaFpmZXRWaDhQVkZ3SG80UGhBWFlwdWI2bkVuNVFfWVk1ZDBvdWhVTEp4a0xaT1diemdOQzNMZjdRNnFPRlgtLXBnY2pFMFZ1SjRqakFDU3otMHdR?oc=5"
-      },
-      {
-        "text": "Equity Group leads Africa-wide partnership to expand agricultural financing and insurance",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVRrRzliV04yWkdzWVMtVWR6cE1tT3d1Z1ZBQUFyTGRjNWRyRGRzc1RRVE5nS1RoeDY1aHB6b0F0SGlBTXA3ZnhLWnhzbXJRWDNUcy11MnFNd3FZNkZPNTg1Z21Zc0JCTTNyOWpTeFVlelNqU2FzZ1BMbFFFR0JrUUlJSGpJeFlnVERjVVF2Q2VNclFTek1xUzE0SnR4U29SZ2FJ?oc=5"
-      }
-    ],
-    "marketGap": "Existing agri‑fintech platforms offer generic loans but none provide gender‑tailored credit scoring, collateral alternatives, or bundled equipment financing for women smallholders. This leaves a financing vacuum for the most productive segment of farmers.",
-    "executionPlan": "Launch a mobile‑first loan marketplace that uses farm productivity data and satellite imagery to assess creditworthiness of women farmers. Partner with Equity Group to pilot the product in Kenya, offering short‑term cash loans plus equipment leasing bundles. Monetize through interest rate spreads and a small service fee on equipment rentals, scaling to other East African markets as data models improve.",
-    "competitor": "Tulaa (generic agri‑fintech platform) – no dedicated women‑focused credit solution",
-    "trend": "Growing emphasis on gender inclusion in agriculture and rising private‑sector financing initiatives across Africa"
   }
 ]
