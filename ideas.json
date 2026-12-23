@@ -1,5 +1,31 @@
 [
   {
+    "id": "grid-resilience-sme",
+    "title": "GridRescue: On‑Demand Backup Power for Nigerian SMEs",
+    "category": "Energy",
+    "tagline": "Frequent grid collapses leave small businesses in the dark and lose revenue",
+    "dateAdded": "2026-12-23",
+    "whyNow": "With nationwide blackouts occurring twice in 24 hours and businesses reporting crippling losses, immediate reliable power is critical for economic stability.",
+    "proof": [
+      {
+        "text": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamJoZFBnTm1QMTAwLWlZRG5DemJCR21tYV9wX0U3MGRWR2t4bmhXRmZyVzNfbkFyM05aWWYzV09uZEFJNjlPa1N0M2ZaUzVid19sQ0EyOGxQVlJYRjBCaDQ5c3hHSnBwaTBndVNMWlhFT3VIel8ydHplanJPQkpoQkZ2Y0Zhbk85cFZwVDY3UFM2eGlsN3k1UHJ3dkQ0a3VhNDF6b3JoX0ctcFV2aWs0aHVwUkdYNkHSAbwBQVVfeXFMTk9tal9aQTVUdlBWUVhUd0t2WTZMSFBwWVV2S3JOTXZJeHBPWkZGWTNRVThXam1RVmh4TEZkZmFBOE8zWmJWM1o1bFhNWW42cjZQWUo3Tk9TS0tIUlRMOFRpdDY3eEZ0cjY1S1R5OGxHLVZHRE41clJGakI5SEMyT196Nk5MNDI1bUpnUFhqY2lYWkF6TFM1WUZLWmh0NE1KM3R2LUItY3JkUGFVU2R1Vm1lRHNoa0s1ODI2N1E?oc=5"
+      },
+      {
+        "text": "National grid collapse left millions without light, crippling businesses and households",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZUmpseVFOWkx1SlNmVHQ3Q3QzN2o1eVFxX1dTOGlnemJiWDRGOU5DbFpIa29zNHRpLUo4cnFzcVNTNmU2SVNyV1FQSmFicTJkb25HOFJEb1hjVjY0RVHSAWNBVV95cUxQZHV4bTFUOXJfMmpPZmFUbXBYRkFjNEtzZng5NHE4Z3RQSTAtMy15bXlwdUlpS1JPeUkzWk91NURIUG11SFdYRm1MR3VCNTE0amg0WXZsdGRhbG1EeVFsWXBMTHc?oc=5"
+      },
+      {
+        "text": "Businesses are ditching the national grid in favor of private solutions",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb0VsV3ZjbmkzeDBMb292RndyUldDZVM2cjNIcVNoaXlXa1VRbEpWVDNiWk1BTm9nSkpPQVhMbVgwUzFYY2dhQWVVY29fVG45eWtEbG1sUWsyQUlrZnQwX2dLc0xIc3VZM2REelQwclZ4MXJ4VGxJcTVjNEJhd21OUUpmS3ZCdw?oc=5"
+      }
+    ],
+    "marketGap": "No affordable, scalable on‑demand backup power service exists for small and medium enterprises that can be activated instantly via mobile payment.",
+    "executionPlan": "Launch an MVP offering modular solar‑plus‑battery kits leased on a pay‑as‑you‑go basis, managed through a mobile app for real‑time monitoring and payment. Pilot with 20 retailers in Lagos, charging a subscription plus kWh usage fee. Scale by partnering with local distributors and securing micro‑finance for leasing.",
+    "competitor": "M‑KOPA (solar home systems) – but no dedicated SME‑focused on‑demand backup service in Nigeria",
+    "trend": "Rapid growth of mobile‑payment platforms and declining costs of solar storage are enabling pay‑as‑you‑go energy solutions."
+  },
+  {
     "id": "rural-diagnostics-access",
     "title": "Rural Diagnostics Hub",
     "category": "Health-tech",
@@ -464,31 +490,5 @@
     "executionPlan": "Develop a mobile app that integrates with payroll systems to load N70k allowances onto prepaid transport cards instantly; start with a pilot of 50 workers in Lagos, charge a small per‑transaction fee, and expand to other firms.",
     "competitor": "None specific; closest alternatives are generic payroll platforms like Paystack which don’t focus on transport allowances",
     "trend": "Rapid growth of mobile payment adoption across Africa is enabling new fintech solutions for everyday expenses."
-  },
-  {
-    "id": "rural-diabetes-diagnostics",
-    "title": "Rural Diabetes Diagnostic Kit",
-    "category": "Health-tech",
-    "tagline": "Rural Nigerians can’t get timely diabetes tests, leading to untreated disease",
-    "dateAdded": "2026-12-03",
-    "whyNow": "Diabetes rates are rising rapidly in Nigeria and affordable mobile diagnostics are now cheap enough to reach remote clinics, making immediate action critical.",
-    "proof": [
-      {
-        "text": "Nigeria faces a growing burden of diabetes with a significant treatment access gap.",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc19TemxKSVVpczg2Y19yRTBCV09uR1FEU1p5eTFEVUZkMVZtZ2Nac3h5WmtlQWpBNmhjb3JJUVZJYzBmbUU5WTJudHppcXRfVVVTNTIxYlVJbE9ld0FtUmFkRkt5NVpuOUQ3QlRfZ1RoRk53RlE4aE93UDBtdFpES09FSXNMMThUSTF3NTBKS0FqbVNNYTY2clNtT2hXWWZYLXVYV2hiaVpQcXhia013?oc=5"
-      },
-      {
-        "text": "Israeli innovations are delivering healthcare services to the last mile in Africa.",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TRUEzcExJY3dteENWYmdaYmNLcFNkZWRRRWR1cWZGZWVrUDZQeXY0RXB4WE15ZXdkR1B6c0lVREZ1RzQ0T2g4bGxDMUhNbUozMW5ZVVI1TTZrYm1rcUJUYXZDMHpKSHNZdXc?oc=5"
-      },
-      {
-        "text": "Critical diagnostic and rehabilitation gaps exist across 32 lower‑resource nations.",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZENxR2tXeXlPaEdpYk0yX2xBcEU1alhnVkRSdGdvQXVqbmdwSEtfcXdsVmUxT25hYmFqMTRfVmZ1ZURCOU5fRXo0bHpzN0NCZFFTbXRTd0pKVHlZZU9QY3JJb24zRDJFY2RObm5sRXdqVDBpOVZXR2Nfc1h1X0tQT1VnazJoaDhsem1IWHg2M05oN1N0Q05LaEctTDJKVzRnZy05X0Y3SEdNUmE5T256X3JoQmlYNnNH?oc=5"
-      }
-    ],
-    "marketGap": "No affordable, portable HbA1c testing service exists for primary health centers in Nigeria’s rural districts, forcing patients to travel long distances for labs.",
-    "executionPlan": "Build a low‑cost handheld HbA1c analyzer paired with a subscription of test strips; pilot the solution in two rural states with local NGOs; charge clinics a per‑test fee and sell aggregated health data dashboards to ministries for a sustainable revenue stream.",
-    "competitor": "None offers a dedicated portable diabetes diagnostic service in rural Nigeria; closest alternatives are generic lab referral networks.",
-    "trend": "Mobile health and point‑of‑care diagnostics are expanding across Africa as smartphone penetration and cheap sensor tech accelerate."
   }
 ]
