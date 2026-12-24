@@ -1,5 +1,31 @@
 [
   {
+    "id": "streamline-data-bundle",
+    "title": "Streamline: Unlimited Holiday Streaming Data Packs",
+    "category": "Connectivity",
+    "tagline": "Young Africans can’t afford binge‑streaming because mobile data is prohibitively expensive.",
+    "dateAdded": "2026-12-24",
+    "whyNow": "Data costs are spiking ahead of the holiday season, and consumers are demanding more video content while budgets are tight, making a low‑cost unlimited streaming solution timely.",
+    "proof": [
+      {
+        "text": "R279 for uncapped prepaid mobile Internet for binge‑streaming this holiday",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFVBeUlfYUtQRWNEa0xoR2x4ZDJvU1RVeWo1STZpMUo5Y2dPZE1EdTFVbkZucUJDTEIydzFmeER1YWdmOFVBTFBzZkVkT0dhQmo4S3RNOElPcV9LbUV3TE5vUHBfdEc3ZXFrelhNQUhPRUg4NlpmUjVobUJqMVBwYzdGTmlBTXBsOUlucEhpSWZZRVhjS3N1c0NZajZpZWdqc2otQWJwSXJMOG5ibjc3T0syckh3XzVJcWptbHJmeThIdkU5"
+      },
+      {
+        "text": "The cost of cheap voice calls in South Africa remains high, reflecting broader mobile pricing pressures",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ19qNGpxeEtVeEZRdVRqelY1WFdRMEp0eUhka21ldVJ6NVpiaW1Gck5sRHBDUV9zS09ZRXB6Y2hxWUF1dllheTNOUkM3X0p3cnRLdHNGbGs3WElra0VQZU9haWJBSTBJNVVkS1JmeEN5ZEhaS2cwNFFxZ185M3ZTQWNIQkFFejFuZWV3ckZaR0xqNGNQWDlEeFRwd2xldw?oc=5"
+      },
+      {
+        "text": "Transport, data and application costs impose a hidden financial burden on job seekers in South Africa",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkd3cnlTVTQ5NzdrREVzMUtYLVdldDJzdTZGOHBuRS1Rb1ExV2FqTmJ1TV9lOHZmd1Y2dnVQODAyZE94dFY3YWFERzlsUHoxQ2RrOFNrdU5qME93dEZ3UGJXQTVVRno3ZEhUUUNodkdoaV8tM2dVUDFSUFlpYmdNZG1ucVJQZDlQZWljV1kyRmZXcDNIanVmbno0cFphbUk4RkxmTkRLdW9zdzBaNmN5cG45S0MyRC1mMEtDTlh2TzRPZ2pXMDMxbVVCX0xXWmVU?oc=5"
+      }
+    ],
+    "marketGap": "No provider currently offers affordable, unlimited data bundles specifically for streaming, leaving consumers to pay per‑GB rates that deter usage.",
+    "executionPlan": "Launch an MVP that partners with a major mobile carrier to offer a prepaid unlimited data add‑on for streaming platforms at a fixed price (e.g., R300/month). Build a simple web portal and USSD code for purchase, and monetize via a subscription fee and revenue share with content partners.",
+    "competitor": "MTN's standard data bundles (none unlimited for streaming) – no direct competitor offering a dedicated streaming‑only unlimited plan.",
+    "trend": "Rising mobile video consumption and holiday binge‑watching are driving demand for cost‑effective data solutions across Africa."
+  },
+  {
     "id": "grid-resilience-sme",
     "title": "GridRescue: On‑Demand Backup Power for Nigerian SMEs",
     "category": "Energy",
@@ -472,23 +498,5 @@
     "executionPlan": "Build an API that ingests transaction data and associated SMS/USSD content, runs AI models to flag anomalous language and identity mismatches, and returns a risk score. Pilot with a Kenyan mobile‑money provider for 2 months, charging per‑transaction risk‑assessment fees. Expand to other East African markets and add a subscription tier for merchants.",
     "competitor": "None offers a standalone AI‑driven real‑time fraud detection layer specifically for mobile‑money ecosystems in Kenya.",
     "trend": "Rapid growth of mobile payments combined with rising deep‑fake and identity‑theft scams is driving demand for smarter, real‑time security solutions."
-  },
-  {
-    "id": "transport-allowance-payments",
-    "title": "TransPay",
-    "category": "Logistics & Transport",
-    "tagline": "Guaranteeing workers get their transport allowance on time, every time",
-    "dateAdded": "2026-12-04",
-    "whyNow": "Fuel scarcity and soaring transport costs are hitting Nigerian workers hard, and recent government promises highlight chronic delays in allowance payouts.",
-    "proof": [
-      {
-        "text": "Minister announced workers will receive payment of N70,000 transport allowance in a week’s time",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84N2JkN2otaDJqY25vN0EycURUYU4wcEZGSVJhenRMLXU2NW9mUTdIQlhGSVFaTEg0Z3ZGRFUyd3VESzkzR1o4a19NakxjZw?oc=5"
-      }
-    ],
-    "marketGap": "There is no dedicated digital service that links employer‑provided transport allowances directly to workers’ prepaid transport cards, eliminating cash delays and uncertainty.",
-    "executionPlan": "Develop a mobile app that integrates with payroll systems to load N70k allowances onto prepaid transport cards instantly; start with a pilot of 50 workers in Lagos, charge a small per‑transaction fee, and expand to other firms.",
-    "competitor": "None specific; closest alternatives are generic payroll platforms like Paystack which don’t focus on transport allowances",
-    "trend": "Rapid growth of mobile payment adoption across Africa is enabling new fintech solutions for everyday expenses."
   }
 ]
