@@ -1,5 +1,31 @@
 [
   {
+    "id": "co-living-hub-ng",
+    "title": "Co‑Living Hub for Young Professionals",
+    "category": "Housing",
+    "tagline": "Young Nigerians forced to stay with parents due to sky‑high rents need affordable, vetted shared housing",
+    "dateAdded": "2026-12-25",
+    "whyNow": "Rising rents in Lagos and Abuja are outpacing wage growth, while digital platforms make it easier to match renters with rooms. The post‑COVID shift toward flexible living arrangements creates immediate demand for a trusted co‑living solution.",
+    "proof": [
+      {
+        "text": "Rent in Lagos has risen by 30% in the past year, making it harder for many Nigerians to afford a home.",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mX1lMd1lGU25NQWo3eElGR3Z4MG1GeTlyMHo4cDIweEhxanpoTUk2V011WjFwNE13ZlhvSmNOZm1MeGUtZWtiN0R3eWZ1RjhwYUVDc3FHZzhjdFJ1Z2fSAWNBVV95cUxOeEpaSUNILUFwa05adTRNR2J4TlFkSG5CWFZpUDY0Y1kwSFhvSzZzTC1jOGNFelZFU1dFSkhlUXhWWDdIZ2dKbGRYZHlSZWxVdUc3UnE3S2xxOGExY2VsQmNQRWs?oc=5"
+      },
+      {
+        "text": "The growing number of Gen Z and Millennials are living with their parents as high housing costs make independence increasingly difficult.",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUnIzUTZJTzROeHg2aXJfUGhUR1dwc1RFRkdWaGx2Vmc1WUdza2lBbjBhY3ZXSXpnNnZ2TXJlRENNNVl3Nkxnc29HNENvZHltSGVrOVgwME93TDlLOElCdFUwcDhGN2xYRzVfdlFIcENSNTBha1ZHUElTNS1JZDM3RzBJRXozVFRldmNZN1lIejRwemxTMmZpcVdVRDlEcElNSWMycThnQWp6S1V2Y2pfajU4UUlZWFhiMDFpdURLLW5VVU5TNFdVYnRjU3JCaTdSeE14REkxU1VvRlM5ampkNFprSlNnV1RmcG9KOFBR?oc=5"
+      },
+      {
+        "text": "Rent crisis is smashing workers, leaving them unable to cover basic living expenses.",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOVpmRnZheExYVWtIN2JXclVJeWdMNUVodHR0Tm5PTnBMMUYwOXRpX3kydXQ0Ry1jLTF4QzhDcGpqUDVmWTI3LWlrbXRjOVZvUFFiejA3dGRHdkFNZDM2bG5FRXZuZWxGRzhhUlAtaU1rb1FMTjkxMVRnSGFHdFdFaEJsQ0pSV0NjZjctOU1hbVBWclBDNjdBaDJmNXhZRnFxSk1xbEtuZE93UWtuQ1JuM1BsRTBjcUg0YWVhWkZFM3NGNk1KczU0eThuRFhyRDVMa1ZFVkp1Y3BJVWN4ZDZILU10N3FkVFpkTnVhTXNNazkzaFZjX3ljdkhqSklxaTV2VzhyS01wMUbSAY4CQVVfeXFMTk4tNVJieUcxS19yeUpjQlJLVXFsajJBSXBqOWdDS0dhblpUSGdkak9zNzNuY2dqYXBDdnBNeHdCUG5VZzhEU2VqQTF3VE9SNnh1YnNhUFFLMzlmOUY5eTBaT3Rta0Q3LVZGc3JKcHM4UDNSa1JxdmF2VG5sMXp5cWlXVTdLMEV1eWRWb1lQR1Nrc1RuZ1BjcTFZUmI4MnpFQ0l6a3V1SmZaYl9kb2Uzd0UxanktQmRfQTFLRTM3Uk1xaVQ1YlVtbmxNeXBkajYtRmF5WlpvYUMyN3Z1TGJDZlJpckE0THd2Z29SZWZiZmlvU0N1eTB4eGZ0clRvMmxsYVFpNTlCZi1uYUVSc3lR?oc=5"
+      }
+    ],
+    "marketGap": "There is no tech‑enabled, trusted co‑living platform that aggregates affordable rooms, verifies landlords, and handles rent‑splitting for young Nigerians; existing options are informal and risky.",
+    "executionPlan": "Build an MVP mobile app that lists verified rooms in Lagos and Abuja, enables users to split rent and sign short‑term contracts, and takes a 5% commission on each match. Pilot with 200 users, partner with property owners and NGOs, then expand to other metros. Monetize via commission, premium listings, and ancillary services like moving assistance.",
+    "competitor": "None directly; closest alternatives are generic platforms like Airbnb or Roomi, which do not focus on long‑term co‑living in the Nigerian market.",
+    "trend": "Rapid urbanization and soaring rental costs are driving demand for shared, affordable housing solutions among Africa’s young workforce."
+  },
+  {
     "id": "streamline-data-bundle",
     "title": "Streamline: Unlimited Holiday Streaming Data Packs",
     "category": "Connectivity",
@@ -472,31 +498,5 @@
     "executionPlan": "Launch an MVP offering a modular solar panel and battery pack on a lease basis, with a mobile app that tracks kWh used and bills per unit. Start with a pilot of 10 frozen‑food stalls in Lagos, partner with local electricians for installation and maintenance, and charge a modest monthly subscription plus usage fees. Scale by adding financing options and expanding to other high‑density market districts.",
     "competitor": "M‑KOPA (Kenya) provides solar home systems but does not target Nigerian small‑business power‑backup needs",
     "trend": "Pay‑as‑you‑go renewable energy models and micro‑grid adoption are accelerating across Africa, creating a ready market for commercial solar‑as‑a‑service solutions."
-  },
-  {
-    "id": "mobile-money-fraud-detection-kenya",
-    "title": "SecurePay AI: Real‑time fraud shield for mobile money",
-    "category": "Fintech & Payments",
-    "tagline": "Mobile money users lose cash to fake messages and stolen identities",
-    "dateAdded": "2026-12-05",
-    "whyNow": "Digital payment adoption is surging across Kenya while identity‑theft and deep‑fake scams have spiked, leaving users vulnerable and regulators demanding stronger protection.",
-    "proof": [
-      {
-        "text": "Fake messages, stolen identities fuel rising digital payment fraud in Kenya",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhjVHZlQ3dWdEZMd2FSQlNscDdpLTFJVk10ZHgwU3JLNVBKdmNRRC1NZk9zSGxtS2FCYzRKS3JkUEU4UVlZZ2h0Umg0cXh6ZUVUdTVITHU4aTA2RHJZOWl4X0V6a21tb0JUU2NXcjZKU3FkZFZ5WDQtSm1EaGZEa1o4bC1adDh1d2xoa0lvdi12QVFJdHVkRDBueUZhakFUYnloMFVicFlheWVqZzg0SUY0Sk42clBhVFRFWjZR"
-      },
-      {
-        "text": "South Africa’s identity fraud rate jumps 37% as deepfake scams surge",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3N6NjY4aDBVWDRYV1lUZG9yQUNleDA3Sll1dnZsLWFKeGphYnZUVFlQRmt4MTdyeXo0bWlKZUt5bGE5TmVZR2E5SVZWd3lQSzZ0UEZMb1lQUlVISDEwQ09Eb3ktR2V6bmxtdTlqWVR4OG44QnU4WEdoQ0d4S2R6Tl9xeEJEMU9YRWc5VkNGTG9lcUpVV0RMR3F0QzA2aGQwUzhqYkl6Um9TbUt3RjMw"
-      },
-      {
-        "text": "How Banks Detect Digital Fraud In Real Time",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3czcyQnZueUNmMTlncm1nS1RKd0lfTXY2bmVoVnZUVnB4ODBnZXo2LWdsMXpQMjZpT1QzejJSaVZuTmZFS2FNQTZDMDk4ZGNqUXlQSGVvSEVtdlRUNUNhOVFTejhISEZ6RW9oTg"
-      }
-    ],
-    "marketGap": "Current mobile‑money platforms rely on generic rule‑based checks and lack a dedicated AI service that analyses messaging patterns and biometric cues in real time, leaving a gap for a plug‑and‑play fraud‑shield.",
-    "executionPlan": "Build an API that ingests transaction data and associated SMS/USSD content, runs AI models to flag anomalous language and identity mismatches, and returns a risk score. Pilot with a Kenyan mobile‑money provider for 2 months, charging per‑transaction risk‑assessment fees. Expand to other East African markets and add a subscription tier for merchants.",
-    "competitor": "None offers a standalone AI‑driven real‑time fraud detection layer specifically for mobile‑money ecosystems in Kenya.",
-    "trend": "Rapid growth of mobile payments combined with rising deep‑fake and identity‑theft scams is driving demand for smarter, real‑time security solutions."
   }
 ]
