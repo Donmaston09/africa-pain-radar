@@ -1,5 +1,31 @@
 [
   {
+    "id": "farmscore-credit",
+    "title": "FarmScore: Credit Scoring for Smallholder Farmers",
+    "category": "Agri-fintech",
+    "tagline": "Smallholder farmers can’t get loans because banks lack reliable credit data",
+    "dateAdded": "2026-12-26",
+    "whyNow": "Digital transaction data and satellite imagery are now affordable, while climate‑linked finance programmes are expanding, creating immediate demand for data‑driven lending tools for Africa’s 30 million smallholders.",
+    "proof": [
+      {
+        "text": "UfarmX is building a credit scoring system for Africa’s overlooked smallholder farmers.",
+        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPeUZaM1c3YWxMWHF4amRMbjZGeW5fcDMzbnVpR1lUZWgySTcwSl92QjVjWHBKbnAtNktQM0N6SFFIX3l6RWo4a3lzQTlwdE1pS2xoaGdCa0hzWTA0T013QkdpVkE4cmJfam1yR2xxdUJVd0x0eE5uajM5dnFHUHpFVk5JMmEzakRjamJ1VzVMZWVPemgxcTQ2X2pUT25JaVhiUlBjakptYVBZUThKalhLc3R1MHYySFVEMzgtR05LNG9UTHU4RVNKX2tmQUgxU3BnMmhWWk52enozZlN5aWFTZnNrMmlySmU2LWhMd24xd3pkUzRSRGtINTE1dDJhMlhPUF8tYjcwZWx5WTJZNUVCenFWdGthWE12MmJ4QUpkOFowaUhUV3l3X3JuWk50aHhHazloTlo0TEdhY2Z0LTRaTGtPbmExcEk?oc=5"
+      },
+      {
+        "text": "Risk‑contingent credit is being introduced to Zambia’s smallholders to expand agricultural finance.",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUmxuUDJOVXNvZ2dibG1IalFjMDBEaW1GZ2lzdXFXV1A0M3h2UVdpcXZxbzdHRU91STUtZUxKdjNVOUZhV09nNkRCR1ZGeGdnSksycEVsNDdEY3JSSXdKeEptMDc5LUlEVHNOcUg4bFlEeGFqOUJZOGdNUC1iOGZtZ1hEYVd2X3J0MVZRZHQyU2FOOVhJMUF0enRIZkk0R08xQ2VBUFpzd3licXhqRnk5Y2RDeGNwSGNKazZoSWtqSGpoUQ?oc=5"
+      },
+      {
+        "text": "New innovations are needed to de‑risk African agri‑food finance and mobilise more capital.",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjdsSGxkYW5JT0NjRld2RWZSRTNwdS1DTVQ2emVZZjZKa05xdGx4M2VPS3lNWkFoSHZNMjhHdGhRSVY2RFlBN0JuYUNZbXlXS2UzVTRvVlV1aGdCSGNSVU9JZFR6a1pjcGZaSzU0WTQteXpCU1ljbDV4QWpNdTYydFhlanlMUlpSZUxNN0kxX2hwUGVqWDFqaUZVLS15b19aWkdjMGpybw?oc=5"
+      }
+    ],
+    "marketGap": "Banks and micro‑finance institutions lack affordable, farmer‑specific credit scores, forcing them to rely on collateral or avoid lending to smallholders altogether.",
+    "executionPlan": "Build a mobile‑first MVP that aggregates farmers’ mobile‑money transactions, input purchase receipts and satellite NDVI data to generate a risk‑contingent credit score. Pilot the model with two Kenyan micro‑finance partners, offering small loans at 5‑7% interest and charging a 1% loan origination fee. Scale by licensing the scoring API to regional banks and expanding data sources to include weather index insurance data.",
+    "competitor": "UfarmX (early‑stage credit‑scoring pilot)",
+    "trend": "Rapid growth of digital finance and agri‑data platforms is unlocking new credit pathways for Africa’s smallholder farmers."
+  },
+  {
     "id": "co-living-hub-ng",
     "title": "Co‑Living Hub for Young Professionals",
     "category": "Housing",
@@ -472,31 +498,5 @@
     "executionPlan": "Build an Android MVP using the UsageStats API to display live per‑app data consumption and send alerts when thresholds are crossed. Partner with MTN to integrate carrier‑level data‑saving bundles and embed quick‑toggle settings. Monetize via a freemium model: basic monitoring free, premium features (detailed analytics, carrier bundle discounts) subscription‑based.",
     "competitor": "My Data Manager (global) – lacks Nigerian‑specific carrier integration and localized data‑saving recommendations",
     "trend": "Rising mobile data costs combined with regulatory pressure for transparency are driving demand for user‑centric data‑management tools."
-  },
-  {
-    "id": "solarboost-paas-small-retail",
-    "title": "SolarBoost Power‑as‑a‑Service for Small Retailers",
-    "category": "Energy",
-    "tagline": "Unreliable grid cuts sales for small shops; affordable solar‑battery kits keep them running",
-    "dateAdded": "2026-12-06",
-    "whyNow": "Blackouts are killing Nigeria’s frozen food trade and 66% of Band A consumers receive less than eight hours of power daily, making reliable electricity a critical bottleneck. Recent pilots show solar‑powered setups can add up to 69 minutes of trading time per day, proving the technology’s impact now.",
-    "proof": [
-      {
-        "text": "Blackouts are killing Nigeria’s frozen food trade.",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEdSTTVtTDB5UHZqcHZuSFpTY2RSS09maVJiMWxwQWVpRzVqOWsxeDltYkRlRXpBNURzYTZmSkd4ZXU2Z0JreW1zZ1c4ZXRMS1dRT1YzTUlyOXc1bWVpRUdFU04yWmo5OWZBLXJUa2lfbkdjSm9Hd2ZVZi1BaVlrb0RSYW5teUdpb3ZIT1I1Tlp4ZnlxcDd3?oc=5"
-      },
-      {
-        "text": "66% of Band A consumers get less than eight hours of power.",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXhlbXNRQXJrYUtSNXJ0MHowWjRXWF9taVNmQ3VyOGUtYWZHY3Z5OHhvX215S0MzaG01SWlDOHRiUGVDVjlqVmRZMVRxSnlWX1FDazJlQWVWbTVObXUzNTRkRGh1MGljYkcxRDZQXzh3WXhlUmhGakVZRFBFRkVSQmY4aXNIV1hDeWJQZ19lRDJ5NWYtN1ZPb2xSMDd6eGMyRzJSMmNzWXgzbFFGc1lNR3ZiMno?oc=5"
-      },
-      {
-        "text": "Solar‑powered businesses extend trading hours by 69 minutes daily.",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmxNa3c4Y3NJek9xbl93dmV6NWppM2YxZF9YQWtTYmNSckNhX3lLNFh1X0xucHVLV3EyMENlUURBcnh3cENlaFh0UHZrRzJJWmJkX2FwUW9LT0dzNjJsS1NweXRTemtCVzNINE9ha1BHYk5Pa1dfY0NDdzVDc09TVHgySWM3TE50Ymp2MEdFaHZ2SWk5YjE0TmtZSi0?oc=5"
-      }
-    ],
-    "marketGap": "There is no affordable, pay‑as‑you‑go solar‑battery service tailored to small commercial retailers and frozen‑food vendors in Nigeria; existing solar kits require high upfront capital and lack real‑time usage monitoring.",
-    "executionPlan": "Launch an MVP offering a modular solar panel and battery pack on a lease basis, with a mobile app that tracks kWh used and bills per unit. Start with a pilot of 10 frozen‑food stalls in Lagos, partner with local electricians for installation and maintenance, and charge a modest monthly subscription plus usage fees. Scale by adding financing options and expanding to other high‑density market districts.",
-    "competitor": "M‑KOPA (Kenya) provides solar home systems but does not target Nigerian small‑business power‑backup needs",
-    "trend": "Pay‑as‑you‑go renewable energy models and micro‑grid adoption are accelerating across Africa, creating a ready market for commercial solar‑as‑a‑service solutions."
   }
 ]
